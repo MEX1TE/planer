@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2ECDF">
+<title>сосян планер — мил-преп</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C05A28'/%3E%3Ctext x='14' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='36' fill='%23FBF7EC'%3Eс%3C/text%3E%3Ccircle cx='50' cy='44' r='5' fill='%23FBF7EC'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --i:0; --dc:#C05A28;
+  --paper:#F2ECDF; --paper2:#E9E1CF; --card:#FBF7EC; --card2:#F5EFE0;
+  --ink:#241F19; --ink2:#6F6557; --ink3:#9C9181;
+  --line:#DCD2BD; --line2:#C9BEA6;
+  --rust:#C05A28; --rust-deep:#9E4318; --rust-btn:#B54E1F; --ember:#E8722C; --rust-soft:#F3DCC9;
+  --sage:#7C9B67; --sage-deep:#4E6B3D; --sage-soft:#E3EAD5;
+  --amber:#D99A2B; --amber-deep:#7E5A0C; --amber-soft:#F4E5C2;
+  --danger:#BF3B2B; --danger-deep:#8E2A1D; --danger-soft:#F2D6CF;
+  --cold:#4C7FB5; --cold-deep:#2F5680; --cold-soft:#DCE7F2;
+  --shadow:0 12px 32px rgba(74,52,28,.10);
+  --shadow-lg:0 22px 50px rgba(74,52,28,.16);
+  --r-lg:22px; --r-md:16px;
+  --disp:'Unbounded',system-ui,sans-serif;
+  --body:'Onest',system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:15px;line-height:1.5;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--rust-soft);color:var(--rust-deep)}
+*{scrollbar-width:thin;scrollbar-color:var(--rust) var(--paper2)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--paper2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--ember),var(--rust));border-radius:8px;border:2px solid var(--paper2)}
+::-webkit-scrollbar-thumb:hover{background:var(--rust-deep)}
+.bg-aurora{position:fixed;inset:-10%;z-index:-2;pointer-events:none;background:radial-gradient(640px 420px at 88% -4%,rgba(232,114,44,.16),transparent 62%),radial-gradient(720px 520px at -8% 28%,rgba(124,155,103,.15),transparent 62%),radial-gradient(560px 420px at 62% 108%,rgba(76,127,181,.10),transparent 62%),radial-gradient(420px 320px at 30% 55%,rgba(142,91,158,.05),transparent 65%);animation:auroraDrift 46s ease-in-out infinite alternate}
+@keyframes auroraDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-28px,20px) scale(1.04)}100%{transform:translate(24px,-16px) scale(1.02)}}
+.bg-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ic{flex:none;vertical-align:-3px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;height:64px;background:rgba(251,247,236,.85);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.h-in{max-width:1280px;margin:0 auto;height:100%;padding:0 20px;display:flex;align-items:center;gap:16px}
+.logo{position:relative;font-family:var(--disp);font-weight:800;font-size:21px;letter-spacing:-.5px;color:var(--ink);white-space:nowrap;padding-top:6px}
+.logo .dot{color:var(--rust)}
+.logo small{font-family:var(--body);font-weight:600;font-size:12px;color:var(--ink2);margin-left:7px;letter-spacing:0}
+.logo .steam{position:absolute;left:1px;top:-7px;width:20px;height:14px;overflow:visible}
+.steam path{stroke:var(--ink);stroke-width:1.7;fill:none;stroke-linecap:round;animation:steam 2.8s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:.5s}.steam path:nth-child(3){animation-delay:1s}
+@keyframes steam{0%{opacity:0;transform:translateY(2.5px)}35%{opacity:.9}100%{opacity:0;transform:translateY(-3.5px)}}
+.tabs{display:flex;gap:4px;margin:0 auto;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tab{display:flex;align-items:center;gap:7px;border:0;background:transparent;color:var(--ink2);font-family:var(--body);font-weight:700;font-size:13.5px;padding:7px 15px;border-radius:999px;cursor:pointer;transition:.2s}
+.tab:hover{background:var(--paper2);color:var(--ink)}
+.tab.on{background:var(--ink);color:var(--card)}
+.badge{display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.badge b{color:var(--ink);font-weight:800}
+.badge .pulse{width:7px;height:7px;border-radius:50%;background:var(--sage);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(124,155,103,.5)}55%{box-shadow:0 0 0 5px rgba(124,155,103,0)}}
+.snd{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;font-weight:700;font-size:12.5px;cursor:pointer;transition:.2s;font-family:var(--body)}
+.snd:hover{border-color:var(--rust);color:var(--rust-deep)}
+.snd.off{color:var(--ink3)}
+main{max-width:1280px;margin:0 auto;padding:86px 20px 48px;display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:26px;align-items:start}
+.view{display:none;min-width:0}
+.view.active{display:block}
+.view.enter{animation:viewIn .45s cubic-bezier(.22,.9,.3,1)}
+@keyframes viewIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+aside.panel{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow-y:auto;padding-right:2px}
+.panel-clone{display:none;margin-bottom:20px}
+.hero{margin-bottom:20px;animation:viewIn .6s cubic-bezier(.22,.9,.3,1)}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(24px,3.4vw,40px);line-height:1.14;letter-spacing:-.5px;margin-bottom:10px}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--rust) 10%,var(--ember) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink2);font-size:15.5px;max-width:640px}
+.hero p b{color:var(--ink)}
+.live-pill{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.live-pill i{width:8px;height:8px;border-radius:50%;background:var(--sage);animation:pulse 2s infinite}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.sec-h{font-family:var(--disp);font-weight:800;font-size:clamp(18px,2vw,24px);letter-spacing:-.3px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:26px 0 14px}
+.sec-h .sub{font-family:var(--body);font-weight:600;font-size:13px;color:var(--ink3)}
+.goal-card{padding:18px;margin-bottom:16px}
+.goal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.goal-btn{border:2px solid var(--line);background:var(--card2);border-radius:var(--r-md);padding:12px 10px;cursor:pointer;text-align:center;transition:.2s;font-family:var(--body)}
+.goal-btn:hover{border-color:var(--line2);transform:translateY(-2px)}
+.goal-btn b{display:block;font-size:15px;font-weight:800;color:var(--ink)}
+.goal-btn span{display:block;font-size:13px;color:var(--ink2);margin-top:2px;font-variant-numeric:tabular-nums}
+.goal-btn.on{border-color:var(--rust);background:var(--rust-soft)}
+.goal-btn.on b{color:var(--rust-deep)}
+.goal-btn.on span{color:var(--rust-deep);font-weight:700}
+.goal-note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+.goal-note b{color:var(--ink2)}
+.prof-row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.prof-item{display:flex;align-items:center;gap:8px}
+.prof-item>span{font-size:12px;font-weight:700;color:var(--ink3);text-transform:uppercase;letter-spacing:.4px}
+.mini-step{display:flex;align-items:center;gap:2px;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px}
+.mini-step button{width:26px;height:26px;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:16px;font-weight:800;cursor:pointer;transition:.15s;display:flex;align-items:center;justify-content:center}
+.mini-step button:hover{background:var(--rust-soft);color:var(--rust-deep)}
+.mini-step button:active{transform:scale(.9)}
+.mini-step b{min-width:52px;text-align:center;font-size:13.5px;font-variant-numeric:tabular-nums}
+.seg{display:flex;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;padding:4px 13px;border-radius:999px;font-weight:700;font-size:13px;color:var(--ink2);cursor:pointer;font-family:var(--body);transition:.15s}
+.seg button.on{background:var(--ink);color:var(--card)}
+select{appearance:none;-webkit-appearance:none;font-family:var(--body);font-weight:600;font-size:13px;color:var(--ink);background:var(--card2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236F6557' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--line);border-radius:999px;padding:7px 32px 7px 14px;cursor:pointer}
+select:hover{border-color:var(--line2)}
+.truth{padding:16px 18px;margin-bottom:16px;border-left:4px solid var(--sage)}
+.truth h3{font-family:var(--disp);font-weight:800;font-size:15px;margin-bottom:8px;display:flex;align-items:center;gap:9px}
+.truth h3 .ic{color:var(--sage-deep)}
+.truth p{font-size:13.5px;color:var(--ink2);margin-bottom:7px}
+.truth p b{color:var(--ink)}
+.truth p:last-child{margin-bottom:0}
+.truth .warnline{background:var(--amber-soft);border:1px solid #E3CB96;color:var(--amber-deep);border-radius:12px;padding:9px 12px;font-size:12.5px;margin-top:9px}
+.truth-live{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px;font-size:13px;font-weight:600}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+.preset-row .lbl{font-size:12px;font-weight:700;color:var(--ink3);text-transform:uppercase;letter-spacing:.4px;margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-family:var(--body);font-weight:700;font-size:13px;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--rust);color:var(--rust-deep);transform:translateY(-1px)}
+.chip:active{transform:scale(.96)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.chip .n{font-size:11.5px;font-weight:800;color:var(--rust);background:var(--rust-soft);border-radius:999px;padding:1px 7px;font-variant-numeric:tabular-nums}
+.chip.on .n{background:rgba(251,247,236,.18);color:var(--card)}
+.chip.dice{background:linear-gradient(120deg,var(--amber-soft),var(--rust-soft));border-color:var(--amber)}
+.chip.fitchip{background:linear-gradient(120deg,var(--sage-soft),#D6E4C4);border-color:var(--sage)}
+.chip.fitchip.on{background:var(--sage-deep);border-color:var(--sage-deep);color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.search{position:relative;flex:1;min-width:180px}
+.search .ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ink3)}
+.search input{width:100%;font-family:var(--body);font-size:14px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px 9px 38px;outline:none;transition:.2s}
+.search input:focus{border-color:var(--rust);box-shadow:0 0 0 3px var(--rust-soft)}
+.search input::placeholder{color:var(--ink3)}
+.found{font-size:12.5px;color:var(--ink3);font-weight:600;margin:-6px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.dish{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.grid.anim .dish{animation:cardIn .5s cubic-bezier(.22,.9,.3,1) both;animation-delay:calc(var(--i)*40ms)}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.dish:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.dish.is-sel{border-color:var(--rust)}
+.dish-art{position:relative;background:linear-gradient(150deg,var(--card2),var(--paper2));border-bottom:1px solid var(--line)}
+.dish-art svg.food{display:block;width:100%;height:auto;transition:transform .35s}
+.dish:hover .dish-art svg.food{transform:scale(1.035)}
+.dish-info{position:absolute;left:10px;top:10px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:rgba(251,247,236,.92);color:var(--ink);font-weight:800;font-size:14px;font-family:var(--body);cursor:pointer;transition:.18s;display:flex;align-items:center;justify-content:center}
+.dish-info:hover{background:var(--ink);color:var(--card);transform:scale(1.08)}
+.dish-pick{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;border:2px solid var(--line2);background:rgba(251,247,236,.95);color:transparent;cursor:pointer;transition:.18s;display:flex;align-items:center;justify-content:center}
+.dish-pick:hover{border-color:var(--rust);transform:scale(1.1)}
+.dish-pick.on{background:var(--rust);border-color:var(--rust);color:#fff;animation:pickPop .3s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pickPop{0%{transform:scale(.6)}100%{transform:scale(1)}}
+.dish-tags{position:absolute;left:10px;bottom:10px;display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;background:rgba(36,31,25,.82);color:var(--card);border-radius:999px;padding:3px 9px}
+.tag.hot{background:rgba(191,59,43,.9)}
+.tag.home{background:rgba(78,107,61,.92)}
+.tag.lite{background:rgba(76,127,181,.95)}
+.dish-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.dish-slot{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--dc)}
+.dish-name{font-size:15px;font-weight:800;line-height:1.28;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.dish-meta{font-size:13px;color:var(--ink2);display:flex;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.dish-meta b{font-size:16px;color:var(--ink);font-weight:800}
+.dish-meta .tm{margin-left:auto;display:flex;align-items:center;gap:4px;font-size:12px;color:var(--ink3)}
+.fit-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.fit-pill{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;border-radius:999px;padding:3px 9px;border:1px solid}
+.fit-pill.fit{background:var(--sage-soft);color:var(--sage-deep);border-color:#B9CCA2}
+.fit-pill.ok{background:var(--amber-soft);color:var(--amber-deep);border-color:#E3CB96}
+.fit-pill.limit{background:var(--danger-soft);color:var(--danger-deep);border-color:#E0B4A9}
+.fit-num{font-size:11.5px;color:var(--ink3);font-weight:700;font-variant-numeric:tabular-nums}
+.light-btn{border:1.5px solid var(--cold);background:var(--cold-soft);color:var(--cold-deep);border-radius:11px;padding:7px 10px;font-family:var(--body);font-weight:800;font-size:12px;cursor:pointer;transition:.18s;display:flex;align-items:center;justify-content:center;gap:6px}
+.light-btn:hover{background:#CFE0EF;transform:translateY(-1px)}
+.light-btn.on{background:var(--cold-deep);border-color:var(--cold-deep);color:#fff}
+.dish-add{margin-top:auto;border:1.5px dashed var(--line2);background:transparent;color:var(--ink2);border-radius:12px;padding:8px;font-family:var(--body);font-weight:700;font-size:13px;cursor:pointer;transition:.18s;display:flex;align-items:center;justify-content:center;gap:6px}
+.dish-add:hover{border-color:var(--rust);color:var(--rust-deep);background:var(--rust-soft)}
+.stepper{margin-top:auto;display:flex;align-items:center;justify-content:space-between;background:var(--rust-soft);border:1.5px solid var(--rust);border-radius:12px;padding:4px}
+.stepper button{width:32px;height:32px;border:0;border-radius:9px;background:var(--card);color:var(--rust-deep);font-size:17px;font-weight:800;cursor:pointer;transition:.15s;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(158,67,24,.15)}
+.stepper button:hover{background:var(--rust);color:#fff}
+.stepper button:active{transform:scale(.88)}
+.stepper span{font-size:13px;font-weight:700;color:var(--rust-deep);font-variant-numeric:tabular-nums}
+.stepper span b{font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:12px 20px;font-family:var(--body);font-weight:800;font-size:14.5px;cursor:pointer;transition:.18s}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:linear-gradient(120deg,var(--rust-btn),var(--ember));color:#fff;box-shadow:0 8px 20px rgba(192,90,40,.32)}
+.btn.primary:hover{box-shadow:0 12px 26px rgba(192,90,40,.42);transform:translateY(-2px)}
+.btn.ghost{background:var(--card);border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--rust);color:var(--rust-deep)}
+.btn.txt{background:transparent;color:var(--ink3);padding:8px 10px;font-weight:700;font-size:13px}
+.btn.txt:hover{color:var(--danger)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+.btn.wide{width:100%}
+.panel-card{padding:20px}
+.panel-head{font-family:var(--disp);font-weight:800;font-size:17px;display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.panel-head i{width:8px;height:8px;border-radius:50%;background:var(--sage);animation:pulse 2s infinite}
+.ring-wrap{position:relative;width:172px;margin:0 auto 12px}
+.ring-wrap svg{display:block;width:100%}
+.ring-fg{transition:stroke-dashoffset .8s cubic-bezier(.22,.9,.3,1),stroke .4s}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring-num{font-family:var(--disp);font-weight:800;font-size:31px;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1}
+.ring-sub{font-size:11.5px;color:var(--ink3);margin-top:5px;font-weight:600}
+.ring-status{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;margin-top:4px}
+.macro-rows{border-top:1px solid var(--line);margin-top:6px}
+.mrow{display:flex;justify-content:space-between;align-items:center;padding:8px 2px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+.mrow b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.mrow b.good{color:var(--sage-deep)}.mrow b.warn{color:var(--amber-deep)}.mrow b.bad{color:var(--danger)}
+.pbar{height:8px;background:var(--paper2);border-radius:99px;overflow:hidden;margin:8px 2px 2px}
+.pbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--ember),var(--rust));transition:width .7s cubic-bezier(.22,.9,.3,1)}
+.pbar i.full{background:linear-gradient(90deg,#A8C48A,var(--sage-deep))}
+.cutbox{background:var(--card2);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 13px;margin:12px 0}
+.cutbox h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--ink3);margin-bottom:8px;display:flex;align-items:center;gap:7px}
+.cutbox h4 .ic{color:var(--sage-deep)}
+.dens{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.dens b{font-family:var(--disp);font-weight:800;font-size:24px;font-variant-numeric:tabular-nums}
+.dens span{font-size:11.5px;color:var(--ink2);font-weight:600}
+.densbar{height:8px;background:var(--paper2);border-radius:99px;overflow:hidden;position:relative;margin-bottom:8px}
+.densbar i{display:block;height:100%;border-radius:99px;transition:width .6s cubic-bezier(.22,.9,.3,1)}
+.densbar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.45;left:60%}
+.cutnote{font-size:12px;color:var(--ink2);line-height:1.45}
+.cutnote b{color:var(--ink)}
+.stat-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 10px}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:var(--r-md);padding:10px 8px;text-align:center}
+.stat b{display:block;font-family:var(--disp);font-weight:800;font-size:21px;font-variant-numeric:tabular-nums}
+.stat span{font-size:11px;color:var(--ink2);font-weight:600}
+.store-chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.store-chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;border-radius:999px;padding:5px 11px}
+.store-chip.fridge{background:var(--card2);border:1px solid var(--line);color:var(--ink2)}
+.store-chip.freezer{background:var(--cold-soft);border:1px solid #B9CFE4;color:var(--cold-deep)}
+.hint{border-radius:var(--r-md);padding:11px 13px;font-size:13px;line-height:1.45;margin-bottom:12px;display:flex;gap:9px;align-items:flex-start}
+.hint .ic{margin-top:1px}
+.hint.ok{background:var(--sage-soft);color:#39512A;border:1px solid #C4D3AE}
+.hint.warn{background:var(--amber-soft);color:var(--amber-deep);border:1px solid #E3CB96}
+.hint.bad{background:var(--danger-soft);color:var(--danger-deep);border:1px solid #E0B4A9}
+.hint.info{background:var(--cold-soft);color:var(--cold-deep);border:1px solid #B9CFE4}
+.panel-actions{display:flex;gap:8px;margin-top:9px;align-items:center}
+.panel-actions .btn.ghost{flex:1;padding:10px 12px;font-size:13px}
+.week-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;animation:cardIn .5s both;animation-delay:calc(var(--i)*50ms)}
+.day-h{display:flex;justify-content:space-between;align-items:baseline}
+.day-h b{font-family:var(--disp);font-weight:800;font-size:15px}
+.day-h span{font-size:12px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums}
+.day-meals{display:flex;flex-direction:column;gap:6px;flex:1}
+.meal{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;background:var(--card2);border-radius:9px;padding:6px 8px}
+.meal i{width:9px;height:9px;border-radius:3px;flex:none}
+.meal .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.meal .x2{font-size:10.5px;font-weight:800;color:var(--rust-deep);background:var(--rust-soft);border-radius:6px;padding:0 5px;flex:none}
+.meal .lt{font-size:9.5px;font-weight:800;color:#fff;background:var(--cold-deep);border-radius:5px;padding:1px 4px;flex:none}
+.meal .frz{color:var(--cold);flex:none;margin-left:auto}
+.day-f{font-size:11.5px;color:var(--ink3);font-weight:600;border-top:1px dashed var(--line);padding-top:7px;font-variant-numeric:tabular-nums}
+.day-free{font-size:12px;color:var(--ink3);border:1.5px dashed var(--line);border-radius:9px;padding:10px 8px;text-align:center}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:14px 0;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:3px}
+.storage-card{padding:16px 18px;margin-top:16px;display:flex;gap:14px;align-items:flex-start}
+.storage-card .ic{color:var(--cold);margin-top:2px}
+.storage-card h4{font-size:14px;font-weight:800;margin-bottom:4px}
+.storage-card p{font-size:13px;color:var(--ink2)}
+.storage-card p b{color:var(--ink)}
+.list-top{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.list-count{font-family:var(--disp);font-weight:800;font-size:clamp(20px,2.4vw,28px)}
+.list-count small{font-family:var(--body);font-weight:600;font-size:13px;color:var(--ink3);display:block;margin-top:2px}
+.list-tools{display:flex;gap:8px;flex-wrap:wrap}
+.progress{height:10px;background:var(--paper2);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--ember),var(--rust));border-radius:99px;transition:width .5s cubic-bezier(.22,.9,.3,1)}
+.progress i.done{background:linear-gradient(90deg,#A8C48A,var(--sage-deep))}
+.cat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;align-items:center}
+.lgroup{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);margin-bottom:14px;overflow:hidden;animation:cardIn .4s both}
+.lgroup-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--card2)}
+.lgroup-h .ic{color:var(--rust-deep)}
+.lgroup-h b{font-size:14px;font-weight:800}
+.lgroup-h .cnt{font-size:12px;color:var(--ink3);font-weight:600;font-variant-numeric:tabular-nums}
+.lgroup-h button{margin-left:auto;border:1px solid var(--line);background:var(--card);border-radius:999px;font-family:var(--body);font-size:11.5px;font-weight:700;color:var(--ink2);padding:4px 11px;cursor:pointer;transition:.15s}
+.lgroup-h button:hover{border-color:var(--sage);color:var(--sage-deep)}
+.item{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--card2);cursor:pointer;transition:background .15s}
+.item:last-child{border-bottom:0}
+.item:hover{background:var(--card2)}
+.item input{appearance:none;-webkit-appearance:none;width:23px;height:23px;flex:none;border:2px solid var(--line2);border-radius:7px;background:var(--card);cursor:pointer;transition:.15s}
+.item input:hover{border-color:var(--rust)}
+.item input:checked{background:var(--ink);border-color:var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4L18 8' stroke='%23FBF7EC' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:16px;background-position:center;background-repeat:no-repeat;animation:pickPop .25s}
+.item .nm{font-size:14px;font-weight:600;flex:1}
+.item .qty{font-size:13.5px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.item.done .nm{text-decoration:line-through;color:var(--ink3)}
+.item.done .qty{color:var(--ink3)}
+.item.done{opacity:.62}
+.list-note{font-size:12.5px;color:var(--ink3);margin-top:4px}
+.cook-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.cook-stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 14px;box-shadow:var(--shadow)}
+.cook-stat b{display:block;font-family:var(--disp);font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.cook-stat span{font-size:11.5px;color:var(--ink2);font-weight:600}
+.cook-start{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:13px;font-weight:700;color:var(--ink2)}
+input[type=time]{font-family:var(--body);font-weight:700;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:11px;padding:7px 12px;color-scheme:light;cursor:pointer}
+input[type=time]:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 3px var(--rust-soft)}
+.order-list{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.order-row{display:flex;align-items:center;gap:11px;background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-md);padding:10px 13px;cursor:grab;transition:border-color .15s,box-shadow .15s;box-shadow:var(--shadow)}
+.order-row:active{cursor:grabbing}
+.order-row.drag-over{border-color:var(--rust);box-shadow:0 -3px 0 0 var(--rust)}
+.order-row.dragging{opacity:.4}
+.order-row .grip{color:var(--ink3)}
+.order-row i.dot{width:11px;height:11px;border-radius:4px;flex:none}
+.order-row .nm{font-weight:700;font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.order-row .mt{font-size:12px;color:var(--ink2);font-weight:600;white-space:nowrap}
+.order-row .mv{display:flex;gap:4px}
+.order-row .mv button{width:26px;height:26px;border:1px solid var(--line);background:var(--card2);border-radius:8px;color:var(--ink2);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+.order-row .mv button:hover{border-color:var(--rust);color:var(--rust-deep)}
+.drag-hint{font-size:12px;color:var(--ink3);margin-bottom:18px}
+.timeline{display:flex;flex-direction:column;gap:7px;margin-bottom:8px}
+.trow{display:grid;grid-template-columns:104px 34px 1fr;gap:11px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:9px 13px;animation:cardIn .4s both;animation-delay:calc(var(--i)*35ms)}
+.trow .tt{font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.trow .ti{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.trow .tx b{font-size:13.5px;font-weight:700;display:block}
+.trow .tx span{font-size:11.5px;color:var(--ink3);font-weight:600}
+.ti.prep{background:var(--rust-soft);color:var(--rust-deep)}
+.ti.oven{background:#F6E0CE;color:var(--ember)}
+.ti.stove{background:var(--amber-soft);color:var(--amber-deep)}
+.ti.cold{background:var(--cold-soft);color:var(--cold-deep)}
+.ti.pack{background:var(--sage-soft);color:var(--sage-deep)}
+.ti.free{background:var(--sage-soft);color:var(--sage-deep)}
+.trow.free-row{background:var(--sage-soft);border-color:#C4D3AE}
+.trow.done-row{background:var(--ink);border-color:var(--ink)}
+.trow.done-row .tt,.trow.done-row .tx b{color:var(--card)}
+.trow.done-row .tx span{color:var(--ink3)}
+.trow.done-row .ti{background:rgba(251,247,236,.14);color:var(--card)}
+.par{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--cold-deep);background:var(--cold-soft);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.recipe{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.recipe summary{list-style:none;display:flex;align-items:center;gap:11px;padding:14px 16px;cursor:pointer;transition:background .15s}
+.recipe summary::-webkit-details-marker{display:none}
+.recipe summary:hover{background:var(--card2)}
+.recipe summary i.dot{width:12px;height:12px;border-radius:4px;flex:none}
+.recipe summary .nm{font-weight:800;font-size:14.5px;flex:1;min-width:0}
+.recipe summary .pr{font-size:12px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums}
+.recipe summary .chev{color:var(--ink3);transition:transform .25s}
+.recipe[open] summary .chev{transform:rotate(180deg)}
+.recipe-b{padding:4px 16px 16px;border-top:1px dashed var(--line)}
+.recipe-b h5{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3);margin:13px 0 7px}
+.ing-line{font-size:13px;color:var(--ink2);line-height:1.7}
+.ing-line b{color:var(--ink);font-weight:700}
+.lite-note{background:var(--cold-soft);border:1px solid #B9CFE4;color:var(--cold-deep);border-radius:11px;padding:9px 12px;font-size:12.5px;font-weight:600;margin-top:10px;display:flex;gap:8px}
+.lite-note .ic{flex:none;margin-top:1px}
+.cstep{display:flex;gap:11px;align-items:flex-start;padding:8px 6px;border-radius:10px;cursor:pointer;transition:background .15s}
+.cstep:hover{background:var(--card2)}
+.cstep input{appearance:none;-webkit-appearance:none;width:21px;height:21px;flex:none;margin-top:1px;border:2px solid var(--line2);border-radius:50%;background:var(--card);cursor:pointer;transition:.15s}
+.cstep input:checked{background:var(--sage-deep);border-color:var(--sage-deep);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4L18 8' stroke='%23FBF7EC' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:14px;background-position:center;background-repeat:no-repeat}
+.cstep .tx{font-size:13.5px;flex:1}
+.cstep .tx small{display:block;font-size:11px;color:var(--ink3);font-weight:700;margin-top:1px}
+.cstep.done .tx{text-decoration:line-through;color:var(--ink3)}
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(36,31,25,.45);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;transition:opacity .3s}
+.scrim.open{opacity:1}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(460px,100%);background:var(--card);border-left:1px solid var(--line);box-shadow:-20px 0 60px rgba(36,31,25,.25);transform:translateX(102%);transition:transform .38s cubic-bezier(.22,.9,.3,1);display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer-h{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.drawer-h b{font-family:var(--disp);font-weight:800;font-size:15px;flex:1}
+.drawer-x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s}
+.drawer-x:hover{background:var(--ink);color:var(--card)}
+.drawer-b{flex:1;overflow-y:auto;padding:16px 18px 20px}
+.drawer-art{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:linear-gradient(150deg,var(--card2),var(--paper2));margin-bottom:14px}
+.drawer-art svg{display:block;width:100%}
+.d-name{font-family:var(--disp);font-weight:800;font-size:19px;line-height:1.25;margin-bottom:6px}
+.d-sub{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.d-chip{font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 10px;background:var(--card2);border:1px solid var(--line);color:var(--ink2)}
+.d-chip.slot{background:var(--rust-soft);border-color:var(--rust);color:var(--rust-deep)}
+.d-chip.hot{background:var(--danger-soft);border-color:#E0B4A9;color:var(--danger-deep)}
+.verdict{border-radius:var(--r-md);padding:12px 14px;margin-bottom:14px;border:1px solid}
+.verdict.fit{background:var(--sage-soft);border-color:#B9CCA2}
+.verdict.ok{background:var(--amber-soft);border-color:#E3CB96}
+.verdict.limit{background:var(--danger-soft);border-color:#E0B4A9}
+.verdict b{display:block;font-size:13.5px;font-weight:800;margin-bottom:4px}
+.verdict.fit b{color:var(--sage-deep)}.verdict.ok b{color:var(--amber-deep)}.verdict.limit b{color:var(--danger-deep)}
+.verdict span{font-size:12.5px;color:var(--ink2);line-height:1.45}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+.cmp-col{border:1.5px solid var(--line);border-radius:var(--r-md);padding:11px;background:var(--card2)}
+.cmp-col.on{border-color:var(--cold);background:var(--cold-soft)}
+.cmp-col h6{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--ink3);margin-bottom:7px}
+.cmp-col.on h6{color:var(--cold-deep)}
+.cmp-col .kv{display:flex;justify-content:space-between;font-size:12.5px;padding:2px 0;font-variant-numeric:tabular-nums}
+.cmp-col .kv b{font-weight:800}
+.cmp-col .delta{font-size:11.5px;font-weight:800;color:var(--sage-deep);margin-top:6px}
+.macro-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.mg{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:9px 6px;text-align:center}
+.mg b{display:block;font-family:var(--disp);font-weight:800;font-size:16px;font-variant-numeric:tabular-nums}
+.mg span{font-size:10.5px;color:var(--ink3);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.mg.k b{color:var(--rust-deep)}
+.d-sec{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3);margin:16px 0 8px}
+.ing-table{width:100%;border-collapse:collapse;font-size:13px}
+.ing-table th{font-size:10.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--ink3);text-align:right;padding:0 4px 6px;font-weight:800}
+.ing-table th:first-child{text-align:left}
+.ing-table td{padding:7px 4px;border-top:1px solid var(--card2);text-align:right;font-variant-numeric:tabular-nums;color:var(--ink2)}
+.ing-table td:first-child{text-align:left;font-weight:600;color:var(--ink)}
+.ing-table td.tot{font-weight:800;color:var(--rust-deep)}
+.d-steps{list-style:none;counter-reset:st}
+.d-steps li{counter-increment:st;display:flex;gap:11px;padding:8px 0;border-top:1px solid var(--card2);font-size:13.5px;align-items:flex-start}
+.d-steps li::before{content:counter(st);flex:none;width:24px;height:24px;border-radius:50%;background:var(--rust-soft);color:var(--rust-deep);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.d-steps li small{display:block;font-size:11px;color:var(--ink3);font-weight:700;margin-top:2px}
+.d-store{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.d-tip{background:var(--amber-soft);border:1px solid #E3CB96;color:var(--amber-deep);border-radius:12px;padding:11px 13px;font-size:12.5px;margin-top:14px;display:flex;gap:8px}
+.d-tip .ic{flex:none;margin-top:1px}
+.drawer-f{border-top:1px solid var(--line);padding:13px 18px;display:flex;gap:10px;align-items:center;background:var(--card)}
+.drawer-f .stepper{margin:0;flex:none;width:150px}
+.drawer-f .btn{flex:1;padding:12px 10px;font-size:13.5px}
+.btn.remove{background:var(--card);border:1.5px solid var(--danger);color:var(--danger)}
+.btn.remove:hover{background:var(--danger-soft)}
+.empty{background:var(--card);border:1.5px dashed var(--line2);border-radius:var(--r-lg);padding:38px 24px;text-align:center;color:var(--ink2)}
+.empty svg{margin-bottom:12px}
+.empty h3{font-family:var(--disp);font-weight:800;font-size:17px;color:var(--ink);margin-bottom:6px}
+.empty p{font-size:13.5px;max-width:380px;margin:0 auto 16px}
+.toasts{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:100;display:flex;flex-direction:column;gap:8px;align-items:center;width:min(460px,calc(100% - 32px));pointer-events:none}
+.toast{pointer-events:auto;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--card);border-radius:14px;padding:12px 16px;font-size:13.5px;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;transform:translateY(14px);transition:.3s cubic-bezier(.22,.9,.3,1);max-width:100%}
+.toast.show{opacity:1;transform:none}
+.toast .ic{color:var(--ember);flex:none}
+.toast span{flex:1}
+.toast button{border:0;background:rgba(251,247,236,.14);color:var(--ember);font-family:var(--body);font-weight:800;font-size:12.5px;border-radius:9px;padding:6px 12px;cursor:pointer;transition:.15s;flex:none}
+.toast button:hover{background:rgba(251,247,236,.24)}
+.mini-sum{display:none;position:fixed;right:16px;bottom:18px;z-index:40;align-items:center;gap:9px;background:var(--ink);color:var(--card);border:0;border-radius:999px;padding:9px 16px 9px 9px;font-family:var(--body);font-weight:700;font-size:13px;cursor:pointer;box-shadow:var(--shadow-lg);font-variant-numeric:tabular-nums;transition:.2s}
+.mini-sum:hover{transform:translateY(-2px)}
+.mini-ring{width:26px;height:26px;border-radius:50%;position:relative;flex:none}
+.mini-ring::after{content:'';position:absolute;inset:5px;border-radius:50%;background:var(--ink)}
+.mini-sum .ic{color:var(--ember)}
+.bnav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(251,247,236,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.bnav-in{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:520px;margin:0 auto}
+.bnav button{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:transparent;color:var(--ink3);font-family:var(--body);font-weight:700;font-size:10.5px;padding:6px 4px;border-radius:12px;cursor:pointer;transition:.15s}
+.bnav button.on{color:var(--rust-deep);background:var(--rust-soft)}
+footer{max-width:1280px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:var(--ink3);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+footer .btn.txt{font-size:12px;padding:4px 6px}
+:focus-visible{outline:2.5px solid var(--rust);outline-offset:2px;border-radius:6px}
+@media (max-width:1099px){
+  main{grid-template-columns:1fr;padding-bottom:60px}
+  aside.panel{display:none}
+  .panel-clone{display:block}
+  body[data-tab="dishes"] .mini-sum{display:flex}
+}
+@media (max-width:899px){
+  .tabs{display:none}
+  .bnav{display:block}
+  main{padding-bottom:130px}
+  .mini-sum{bottom:calc(80px + env(safe-area-inset-bottom))}
+  .toasts{bottom:calc(84px + env(safe-area-inset-bottom))}
+  footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+@media (max-width:760px){
+  .drawer{top:auto;left:0;right:0;bottom:0;width:100%;height:92vh;height:92dvh;border-radius:24px 24px 0 0;border-left:0;border-top:1px solid var(--line);transform:translateY(104%)}
+  .drawer.open{transform:none}
+  .badge{padding:6px 10px;font-size:12px}
+  .snd span{display:none}
+  .snd{padding:8px 10px}
+  .logo{font-size:18px}
+  .logo small{display:none}
+  .h-in{gap:10px;padding:0 14px}
+  main{padding-left:14px;padding-right:14px}
+  .cook-stats{gap:7px}
+  .cook-stat{padding:9px 10px}
+  .cook-stat b{font-size:15px}
+  .trow{grid-template-columns:88px 30px 1fr;gap:8px;padding:8px 10px}
+  .trow .tt{font-size:11px}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:repeat(2,1fr);gap:11px}
+  .dish-body{padding:10px 11px 12px}
+  .dish-name{font-size:13.5px}
+  .dish-meta b{font-size:14px}
+  .goal-btn b{font-size:13px}
+  .goal-btn span{font-size:11.5px}
+  .stat-trio{gap:6px}
+  .hero p{font-size:14px}
+  .light-btn{font-size:11px;padding:6px 8px}
+  .cmp{grid-template-columns:1fr}
+}
+@media (max-width:370px){.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body data-tab="dishes">
+<div class="bg-aurora"></div><div class="bg-grain"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#A8C48A"/><stop offset=".6" stop-color="#7C9B67"/><stop offset="1" stop-color="#4E6B3D"/>
+</linearGradient></defs></svg>
+
+<header>
+  <div class="h-in">
+    <div class="logo">
+      <svg class="steam" viewBox="0 0 20 14"><path d="M4 13c-1.4-2 1.4-3 0-5.4"/><path d="M10 13c-1.4-2 1.4-3 0-5.4"/><path d="M16 13c-1.4-2 1.4-3 0-5.4"/></svg>
+      сосян<span class="dot">.</span><small>планер</small>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Разделы планера">
+      <button class="tab on" role="tab" aria-selected="true" data-action="tab" data-tab="dishes" id="tab-dishes"></button>
+      <button class="tab" role="tab" aria-selected="false" data-action="tab" data-tab="week" id="tab-week"></button>
+      <button class="tab" role="tab" aria-selected="false" data-action="tab" data-tab="list" id="tab-list"></button>
+      <button class="tab" role="tab" aria-selected="false" data-action="tab" data-tab="cook" id="tab-cook"></button>
+    </nav>
+    <div class="badge" title="В среднем за день"><span class="pulse"></span><b class="js-badge-kcal">0</b>&nbsp;ккал · Б&nbsp;<b class="js-badge-p">0</b></div>
+    <button class="snd" data-action="sound" id="sndBtn" aria-pressed="true"></button>
+  </div>
+</header>
+
+<main>
+  <div style="min-width:0">
+    <section class="view active" id="view-dishes" role="tabpanel">
+      <div class="hero">
+        <h1>Еда на неделю <em>за одну готовку</em></h1>
+        <p>Один поход в магазин, один день на кухне — это всё <b>мил-преп</b>, система заготовок еды.</p>
+        <span class="live-pill"><i></i>Живой планер — можно нажимать</span>
+      </div>
+
+      <div class="card truth">
+        <h3 id="truthIc">Подойдут ли эти блюда для похудения?</h3>
+        <p><b>Да — если ты попадаешь в дефицит калорий.</b> Худеют не от «правильных» продуктов, а от суммы за день: плов и пельмени тоже вписываются, если порция укладывается в норму.</p>
+        <p>Но есть нюанс: важны <b>белок и сытость</b>. Борщ, минтай, курица с картошкой и творожная запеканка дают много белка на калорию — на них наедаешься. Оливье, жареная картошка, драники и оладьи — вкусные, но калорийные и «пустые» по белку: их лучше включать в лайт-версии или есть реже.</p>
+        <p>У каждого блюда ниже есть <b>индекс «г белка / 100 ккал»</b> и переключатель <b>«Лайт»</b>: он меняет рецепт (постное мясо, меньше масла, запекание вместо жарки), пересчитывает КБЖУ и обновляет список покупок.</p>
+        <div class="warnline">Честно: КБЖУ здесь — оценка. Масло, майонез и жирность фарша легко добавляют 100–200 ккал к порции. Готовь по граммам из рецепта — тогда цифры сходятся.</div>
+        <div class="truth-live js-truth-live"></div>
+      </div>
+
+      <div class="card goal-card">
+        <div class="goal-grid" role="group" aria-label="Цель">
+          <button class="goal-btn" data-action="goal" data-goal="lose"><b>Похудеть</b><span class="js-goal-kcal" data-g="lose">—</span></button>
+          <button class="goal-btn" data-action="goal" data-goal="keep"><b>Держать</b><span class="js-goal-kcal" data-g="keep">—</span></button>
+          <button class="goal-btn" data-action="goal" data-goal="gain"><b>Набрать</b><span class="js-goal-kcal" data-g="gain">—</span></button>
+        </div>
+        <div class="goal-note">Считает твою норму по росту, весу и цели (формула Миффлина — Сан Жеора). Поддержка сейчас: <b class="js-tdee">—</b></div>
+        <div class="prof-row">
+          <div class="prof-item"><span>Вес</span><div class="mini-step"><button data-action="prof" data-key="weight" data-d="-1" aria-label="Минус кг">−</button><b><span class="js-prof-weight">75</span> кг</b><button data-action="prof" data-key="weight" data-d="1" aria-label="Плюс кг">+</button></div></div>
+          <div class="prof-item"><span>Рост</span><div class="mini-step"><button data-action="prof" data-key="height" data-d="-1" aria-label="Минус см">−</button><b><span class="js-prof-height">178</span> см</b><button data-action="prof" data-key="height" data-d="1" aria-label="Плюс см">+</button></div></div>
+          <div class="prof-item"><span>Возраст</span><div class="mini-step"><button data-action="prof" data-key="age" data-d="-1" aria-label="Минус год">−</button><b><span class="js-prof-age">27</span></b><button data-action="prof" data-key="age" data-d="1" aria-label="Плюс год">+</button></div></div>
+          <div class="seg" role="group" aria-label="Пол"><button data-action="sex" data-sex="m">М</button><button data-action="sex" data-sex="f">Ж</button></div>
+          <select id="activity" aria-label="Активность">
+            <option value="1.2">Сидячая работа</option>
+            <option value="1.375">Тренировки 1–3 раза</option>
+            <option value="1.55">Тренировки 3–5 раз</option>
+            <option value="1.725">Тренировки 6–7 раз</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="preset-row">
+        <span class="lbl">Быстрый старт</span>
+        <button class="chip fitchip" data-action="preset" data-preset="cut">💪 Неделя для похудения</button>
+        <button class="chip" data-action="preset" data-preset="home">🏠 Домашняя неделя</button>
+        <button class="chip" data-action="preset" data-preset="protein">Много белка</button>
+        <button class="chip" data-action="preset" data-preset="nopot">Без плиты</button>
+        <button class="chip dice" data-action="dice" id="diceBtn"></button>
+        <button class="chip" data-action="light-all" id="lightAllBtn"></button>
+      </div>
+
+      <h2 class="sec-h">Выбери блюда <span class="sub js-plan-count"></span></h2>
+      <div class="filters">
+        <div class="search"><span id="searchIc"></span><input id="search" type="search" placeholder="Поиск: борщ, пельмени, курица…" autocomplete="off"></div>
+        <button class="chip on" data-action="slot" data-slot="all">Все</button>
+        <button class="chip" data-action="slot" data-slot="Завтрак">Завтрак</button>
+        <button class="chip" data-action="slot" data-slot="Обед">Обед</button>
+        <button class="chip" data-action="slot" data-slot="Ужин">Ужин</button>
+      </div>
+      <div class="filters" style="margin-top:-4px">
+        <button class="chip fitchip" data-action="tag" data-tag="fit">💪 для похудения</button>
+        <button class="chip" data-action="tag" data-tag="домашнее">🏠 домашнее</button>
+        <button class="chip" data-action="tag" data-tag="суп">суп</button>
+        <button class="chip" data-action="tag" data-tag="салат">салат</button>
+        <button class="chip" data-action="tag" data-tag="острое">🌶 острое</button>
+        <button class="chip" data-action="tag" data-tag="морозилка">❄ в морозилку</button>
+        <button class="chip" data-action="tag" data-tag="быстро">≤ 30 мин</button>
+        <select id="sortSel" aria-label="Сортировка">
+          <option value="default">Как в меню</option>
+          <option value="density">Больше белка на 100 ккал</option>
+          <option value="kcal">Меньше калорий</option>
+          <option value="protein">Больше белка</option>
+          <option value="time">Быстрее готовить</option>
+          <option value="gap">Ближе к остатку</option>
+        </select>
+        <button class="chip" data-action="clear-filters" id="clearFilters" hidden>✕ Сбросить фильтры</button>
+      </div>
+      <div class="found js-found"></div>
+      <div class="grid js-grid"></div>
+    </section>
+
+    <section class="view" id="view-week" role="tabpanel">
+      <div class="list-top">
+        <h2 class="sec-h" style="margin:0">Твоя неделя</h2>
+        <button class="btn ghost" data-action="export-plan" id="exportPlan"></button>
+      </div>
+      <div class="panel-clone js-panel-clone"></div>
+      <div class="js-week"></div>
+    </section>
+
+    <section class="view" id="view-list" role="tabpanel">
+      <div class="list-top">
+        <div class="list-count"><span class="js-checked">0</span> из <span class="js-total">0</span><small>позиций куплено</small></div>
+        <div class="list-tools">
+          <button class="btn primary" data-action="copy-list" id="copyBtn"></button>
+          <button class="btn ghost" data-action="download-list" id="dlBtn"></button>
+          <span id="shareSlot"></span>
+          <button class="btn txt" data-action="reset-checks" id="resetChecks">Сбросить отметки</button>
+        </div>
+      </div>
+      <div class="progress"><i class="js-progress" style="width:0%"></i></div>
+      <div class="cat-chips js-cat-chips"></div>
+      <div class="js-list-groups"></div>
+      <p class="list-note">Лайт-версии меняют состав корзины: постное мясо, йогурт вместо майонеза, меньше масла. Галочкой отмечай то, что уже в корзине или есть дома.</p>
+    </section>
+
+    <section class="view" id="view-cook" role="tabpanel">
+      <h2 class="sec-h" style="margin-top:0">День готовки <span class="sub">один заход — и неделя закрыта</span></h2>
+      <div class="js-cook-controls" hidden>
+        <div class="cook-stats">
+          <div class="cook-stat"><b class="js-cook-active">—</b><span>активно у плиты</span></div>
+          <div class="cook-stat"><b class="js-cook-done">—</b><span>всё готово к</span></div>
+          <div class="cook-stat"><b class="js-cook-free">—</b><span>свободно, пока печётся</span></div>
+        </div>
+        <div class="cook-start"><span id="clockIc"></span>Начинаю в <input type="time" id="startTime" value="12:00"></div>
+      </div>
+      <div class="js-cook-body"></div>
+    </section>
+  </div>
+  <aside class="panel js-panel" aria-label="Сводка недели"></aside>
+</main>
+
+<footer>
+  <span><b style="color:var(--rust)">сосян.</b> — готовь один раз, ешь всю неделю. Данные хранятся только в твоём браузере.</span>
+  <button class="btn txt" data-action="reset-all">Сбросить всё</button>
+</footer>
+
+<button class="mini-sum" data-action="tab" data-tab="week" aria-label="Открыть сводку недели">
+  <span class="mini-ring js-mini-ring"></span>
+  <span><b class="js-mini-kcal">0</b> / <span class="js-mini-norm">0</span> ккал</span>
+  <span id="miniArrow"></span>
+</button>
+
+<nav class="bnav" aria-label="Разделы">
+  <div class="bnav-in">
+    <button class="on" data-action="tab" data-tab="dishes" id="bn-dishes"></button>
+    <button data-action="tab" data-tab="week" id="bn-week"></button>
+    <button data-action="tab" data-tab="list" id="bn-list"></button>
+    <button data-action="tab" data-tab="cook" id="bn-cook"></button>
+  </div>
+</nav>
+
+<div class="scrim js-scrim" hidden></div>
+<aside class="drawer js-drawer" hidden role="dialog" aria-modal="true" aria-label="Рецепт"></aside>
+<div class="toasts js-toasts" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s);};
+var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s));};
+var fmt=function(n){return Math.round(n).toLocaleString('ru-RU');};
+var clamp=function(v,a,b){return Math.min(b,Math.max(a,v));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};
+var plural=function(n,a,b,c){n=Math.abs(n)%100;var d=n%10;if(n>10&&n<20)return c;if(d>1&&d<5)return b;if(d===1)return a;return c;};
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function mulberry(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function hash(s){var h=9;for(var i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),387420489);return h>>>0;}
+
+var P={
+bowl:'<path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M9 8V6M12 8V5M15 8V6"/>',
+calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+cart:'<path d="M4 6h2l2.4 10.4a1.5 1.5 0 0 0 1.5 1.1h7.6a1.5 1.5 0 0 0 1.5-1.2L20.5 9H7"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/>',
+pot:'<path d="M5 10h14v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z"/><path d="M3 10h18M8 10a4 4 0 0 1 8 0M12 6V5"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',
+x:'<path d="M6 6l12 12M18 6L6 18"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>',
+sound:'<path d="M4 10v4h4l5 4V6L8 10Z"/><path d="M16.5 9a4.2 4.2 0 0 1 0 6M18.8 7a7.5 7.5 0 0 1 0 10"/>',
+mute:'<path d="M4 10v4h4l5 4V6L8 10Z"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5"/>',
+dice:'<rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/>',
+copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H7a2 2 0 0 0-2 2v8"/>',
+download:'<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+share:'<circle cx="6" cy="12" r="2.2"/><circle cx="17" cy="6" r="2.2"/><circle cx="17" cy="18" r="2.2"/><path d="M8 11l7-4M8 13l7 4"/>',
+drag:'<circle cx="9" cy="6" r="1.4" fill="currentColor" stroke="none"/><circle cx="15" cy="6" r="1.4" fill="currentColor" stroke="none"/><circle cx="9" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="9" cy="18" r="1.4" fill="currentColor" stroke="none"/><circle cx="15" cy="18" r="1.4" fill="currentColor" stroke="none"/>',
+up:'<path d="M6 14l6-6 6 6"/>',down:'<path d="M6 10l6 6 6-6"/>',
+snow:'<path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/>',
+clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+flame:'<path d="M12 3c1 3 5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 1.5 1 2 1.5 2C10 7 11 5 12 3Z"/>',
+box:'<path d="M4 8l8-4 8 4v8l-8 4-8-4Z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
+leaf:'<path d="M5 19C5 9 12 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19c3-5 7-8 11-10"/>',
+meat:'<circle cx="14.5" cy="9.5" r="6"/><path d="M10.5 13.5L6 18"/><circle cx="4.8" cy="18.2" r="1.5"/><circle cx="6.8" cy="20.2" r="1.5"/>',
+fish:'<path d="M5 12c2.5-3.5 6-5.5 9.5-5.5 2.8 0 4.8 1.8 6.5 5.5-1.7 3.7-3.7 5.5-6.5 5.5C11 17.5 7.5 15.5 5 12Z"/><path d="M5 12l-3-3v6Z"/><circle cx="16" cy="10.5" r=".9" fill="currentColor" stroke="none"/>',
+milk:'<path d="M8 3h8l2 5v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8Z"/><path d="M6 8h12M12 3v5"/>',
+wheat:'<path d="M12 21V8"/><path d="M12 8c-3 0-4-2-4-5 3 0 4 2 4 5ZM12 8c3 0 4-2 4-5-3 0-4 2-4 5ZM12 13c-3 0-4-2-4-5 3 0 4 2 4 5ZM12 13c3 0 4-2 4-5-3 0-4 2-4 5Z"/>',
+bottle:'<path d="M10 3h4v3l2 3v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V9l2-3Z"/><path d="M8 13h8"/>',
+shaker:'<path d="M8.5 8h7l1.2 11a1.6 1.6 0 0 1-1.6 1.8H8.9A1.6 1.6 0 0 1 7.3 19Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2M10.5 4.5h.01M13.5 4.5h.01"/>',
+arrowR:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+reset:'<path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4h-4"/>',
+spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/>',
+shield:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6Z"/><path d="M9 12l2 2 4-4"/>',
+bolt:'<path d="M13 3L5 14h6l-1 7 8-11h-6Z"/>'
+};
+function I(n,s){s=s||18;return '<svg class="ic" width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[n]+'</svg>';}
+
+var CATS=['Мясо и птица','Рыба и морепродукты','Молочка и яйца','Овощи и фрукты','Крупы и бакалея','Соусы и масла','Специи','Контейнеры'];
+var CAT_SHORT={'Мясо и птица':'Мясо','Рыба и морепродукты':'Рыба','Молочка и яйца':'Молочка','Овощи и фрукты':'Овощи','Крупы и бакалея':'Крупы','Соусы и масла':'Соусы','Специи':'Специи','Контейнеры':'Контейнеры'};
+var CAT_ICON={'Мясо и птица':'meat','Рыба и морепродукты':'fish','Молочка и яйца':'milk','Овощи и фрукты':'leaf','Крупы и бакалея':'wheat','Соусы и масла':'bottle','Специи':'shaker','Контейнеры':'box'};
+var DAYS=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];
+var SLOT_ORD={'Завтрак':0,'Обед':1,'Ужин':2};
+var M='Мясо и птица',F='Рыба и морепродукты',D='Молочка и яйца',V='Овощи и фрукты',G='Крупы и бакалея',S='Соусы и масла',SP='Специи';
+
+var DISHES=[
+{id:'kotlety',name:'Домашние котлеты с картофельным пюре',short:'Котлеты с пюре',slot:'Ужин',kcal:560,p:32,f:26,c:48,time:45,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#B5722F',
+tip:'Котлеты замораживай парами в пакете. Пюре при разогреве оживи ложкой горячего молока.',
+ing:[['Фарш домашний (свинина+говядина)',130,'г',M],['Картофель',200,'г',V],['Молоко 1,5%',40,'мл',D],['Масло сливочное',5,'г',D],['Лук репчатый',30,'г',V],['Яйцо С1',0.3,'шт',D],['Сухари панировочные',15,'г',G],['Масло подсолнечное',7,'мл',S]],
+steps:[['Вымеси фарш с тёртым луком, яйцом и сухарями, слегка отбей',6,'prep'],['Слепи котлеты мокрыми руками',4,'prep'],['Картофель почисти и нарежь',4,'prep'],['Вари картофель до мягкости',18,'cook'],['Обжарь котлеты по 4 минуты с каждой стороны',10,'cook'],['Разомни картофель с тёплым молоком и маслом',4,'cook']]},
+{id:'borsch',name:'Борщ с говядиной и сметаной',short:'Борщ',slot:'Обед',kcal:420,p:30,f:20,c:32,time:80,method:'stove',tags:['домашнее','суп','морозилка'],fridge:4,freezer:true,color:'#9E2B3E',
+tip:'На второй день борщ вкуснее. Замораживай без сметаны — добавляй уже при подаче.',
+ing:[['Говядина (мякоть)',120,'г',M],['Капуста белокочанная',100,'г',V],['Свёкла',80,'г',V],['Картофель',80,'г',V],['Морковь',50,'г',V],['Лук репчатый',40,'г',V],['Томатная паста',20,'г',S],['Сметана 15%',20,'г',D],['Масло подсолнечное',5,'мл',S],['Чеснок',5,'г',V],['Укроп',5,'г',V],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Капусту нашинкуй, свёклу и морковь — тонкой соломкой, лук кубиком',8,'prep'],['Картофель кубиком, чеснок и укроп поруби',4,'prep'],['Вари бульон из говядины на тихом огне, мясо достань и нарежь',50,'cook'],['Сделай зажарку: лук, морковь, свёкла с томатной пастой',8,'cook'],['Собери борщ: картофель, капуста, зажарка, мясо и лавровый лист',12,'cook']]},
+{id:'plov',name:'Плов с курицей',short:'Плов с курицей',slot:'Обед',kcal:580,p:35,f:18,c:65,time:50,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#D9A05B',
+tip:'Не перемешивай рис с зирваком до готовности — плов томится слоями. Чеснок клади целой головкой.',
+ing:[['Куриное бедро (без кожи)',140,'г',M],['Рис круглозёрный',80,'г',G],['Морковь',80,'г',V],['Лук репчатый',40,'г',V],['Масло подсолнечное',10,'мл',S],['Чеснок',10,'г',V],['Зира',2,'г',SP],['Перец чёрный молотый',1,'г',SP]],
+steps:[['Курицу нарежь крупными кусками',4,'prep'],['Морковь — длинной соломкой, лук полукольцами',6,'prep'],['Рис промой до прозрачной воды',2,'prep'],['Обжарь курицу с луком до румяности',10,'cook'],['Потуши морковь с зирой — это зирвак',8,'cook'],['Засыпь рис, залей водой 1:1,5, воткни чеснок и томи под крышкой',17,'cook']]},
+{id:'chickenpot',name:'Курица запечённая с картошкой',short:'Курица с картошкой',slot:'Ужин',kcal:590,p:42,f:24,c:46,time:60,method:'oven',tags:['домашнее','духовка','морозилка'],fridge:4,freezer:true,color:'#C96B2E',
+tip:'Маринуй в паприке и чесноке хотя бы 20 минут — можно с утра. Картошку клади под курицу, чтобы пропиталась соком.',
+ing:[['Куриные голени',180,'г',M],['Картофель',220,'г',V],['Чеснок',5,'г',V],['Паприка копчёная',2,'г',SP],['Масло подсолнечное',8,'мл',S],['Розмарин сушёный',1,'г',SP]],
+steps:[['Голени натри чесноком, паприкой и маслом',5,'prep'],['Картофель дольками, смешай с розмарином и маслом',5,'prep'],['Запекай при 200° на одном противне до румяной корочки',45,'cook']]},
+{id:'flot',name:'Макароны по-флотски',short:'Макароны по-флотски',slot:'Ужин',kcal:540,p:32,f:20,c:55,time:25,method:'stove',tags:['домашнее','быстро','морозилка'],fridge:4,freezer:true,color:'#8A5A33',
+tip:'Смешай макароны с фаршем прямо в сковороде и плесни половник воды от варки — не будет сухо.',
+ing:[['Фарш домашний (свинина+говядина)',120,'г',M],['Макароны (рожки)',80,'г',G],['Лук репчатый',50,'г',V],['Масло подсолнечное',7,'мл',S],['Перец чёрный молотый',1,'г',SP]],
+steps:[['Лук нарежь мелким кубиком',3,'prep'],['Поставь воду для макарон',2,'prep'],['Отвари макароны до аль денте',10,'cook'],['Обжарь фарш с луком до румяности',9,'cook'],['Соедини в сковороде и прогрей вместе',2,'cook']]},
+{id:'syrniki',name:'Сырники со сметаной',short:'Сырники',slot:'Завтрак',kcal:420,p:28,f:18,c:36,time:25,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#E0B077',
+tip:'Творог бери сухой и протри через сито — сырники будут нежными и не расползутся. Замораживай сырыми, жарь без разморозки.',
+ing:[['Творог 9%',180,'г',D],['Яйцо С1',0.5,'шт',D],['Мука пшеничная',25,'г',G],['Сахар',10,'г',G],['Масло подсолнечное',5,'мл',S],['Сметана 15%',20,'г',D],['Ванилин',1,'г',SP]],
+steps:[['Протри творог, смешай с яйцом, сахаром, мукой и ванилином',6,'prep'],['Сформируй шайбочки, обваляй в муке',4,'prep'],['Обжарь на среднем огне по 3 минуты с каждой стороны',8,'cook'],['Доведи до готовности под крышкой',4,'cook']]},
+{id:'kupech',name:'Гречка по-купечески с фаршем',short:'Гречка по-купечески',slot:'Обед',kcal:520,p:30,f:18,c:55,time:30,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#6B4A26',
+tip:'Гречку не мешай после закладки воды — только в конце, когда вся влага впитается.',
+ing:[['Фарш домашний (свинина+говядина)',110,'г',M],['Гречка ядрица',70,'г',G],['Лук репчатый',40,'г',V],['Морковь',50,'г',V],['Томатная паста',15,'г',S],['Масло подсолнечное',7,'мл',S]],
+steps:[['Лук кубиком, морковь на тёрке',5,'prep'],['Гречку промой и перебери',2,'prep'],['Обжарь фарш с овощами и томатной пастой',8,'cook'],['Засыпь гречку, залей 1:2 и томи под крышкой',15,'cook']]},
+{id:'golubcy',name:'Ленивые голубцы в томатно-сметанном соусе',short:'Ленивые голубцы',slot:'Ужин',kcal:480,p:30,f:18,c:45,time:50,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#9AA83E',
+tip:'Капусту не бланшируй — просто тонко нашинкуй и помни с щепоткой соли, она дойдёт в соусе.',
+ing:[['Фарш домашний (свинина+говядина)',110,'г',M],['Капуста белокочанная',120,'г',V],['Рис круглозёрный',40,'г',G],['Лук репчатый',30,'г',V],['Морковь',40,'г',V],['Томатная паста',15,'г',S],['Сметана 15%',15,'г',D],['Масло подсолнечное',5,'мл',S]],
+steps:[['Капусту тонко нашинкуй и помни с солью',4,'prep'],['Лук и морковь измельчи',4,'prep'],['Смешай фарш с капустой и промытым рисом, слепи котлетки',6,'prep'],['Обжарь котлетки до корочки',8,'cook'],['Туши в соусе из пасты, сметаны и воды под крышкой',22,'cook']]},
+{id:'omlet',name:'Омлет пышный с помидорами',short:'Омлет',slot:'Завтрак',kcal:350,p:24,f:24,c:10,time:15,method:'stove',tags:['домашнее','быстро','без глютена'],fridge:2,freezer:false,color:'#E8C43E',
+tip:'Молоко холодное, сковорода с толстым дном и крышка — омлет поднимется и не осядет.',
+ing:[['Яйцо С1',3,'шт',D],['Молоко 1,5%',60,'мл',D],['Помидор',60,'г',V],['Зелёный лук',5,'г',V],['Масло сливочное',5,'г',D]],
+steps:[['Взбей яйца с холодным молоком и солью — без пены',3,'prep'],['Помидор кубиком, лук кольцами',2,'prep'],['Вылей на сковороду с помидорами, готовь под крышкой на тихом огне',9,'cook']]},
+{id:'sup',name:'Куриный суп с лапшой',short:'Куриный суп',slot:'Обед',kcal:320,p:24,f:10,c:32,time:45,method:'stove',tags:['домашнее','суп'],fridge:3,freezer:false,color:'#D9B45F',
+tip:'Лапшу кидай за 5 минут до конца — иначе к обеду раскиснет. Храни до 3 дней.',
+ing:[['Курица (окорочок)',120,'г',M],['Вермишель',40,'г',G],['Картофель',60,'г',V],['Морковь',40,'г',V],['Лук репчатый',30,'г',V],['Укроп',5,'г',V],['Масло подсолнечное',3,'мл',S],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Овощи нарежь: картофель кубиком, морковь кружками, лук кубиком',6,'prep'],['Свари бульон из окорочка, мясо достань и разбери',25,'cook'],['Вари овощи в бульоне',10,'cook'],['Верни мясо, добавь вермишель и лавровый лист',5,'cook']]},
+{id:'cabbage',name:'Тушёная капуста с курицей',short:'Капуста с курицей',slot:'Ужин',kcal:360,p:30,f:14,c:26,time:35,method:'stove',tags:['домашнее','низкоуглеводное','морозилка'],fridge:4,freezer:true,color:'#8FA86B',
+tip:'Капуста уваривается вдвое — бери полную кастрюлю. На следующий день только вкуснее.',
+ing:[['Грудка куриная (филе)',130,'г',M],['Капуста белокочанная',200,'г',V],['Морковь',50,'г',V],['Лук репчатый',30,'г',V],['Томатная паста',15,'г',S],['Масло подсолнечное',7,'мл',S]],
+steps:[['Капусту нашинкуй, морковь на тёрке, лук кубиком',6,'prep'],['Курицу нарежь полосками',3,'prep'],['Обжарь курицу до румяности',6,'cook'],['Туши капусту с овощами и пастой под крышкой',18,'cook']]},
+{id:'mintai',name:'Минтай запечённый с овощами',short:'Минтай с овощами',slot:'Ужин',kcal:420,p:36,f:14,c:34,time:40,method:'oven',tags:['домашнее','духовка'],fridge:3,freezer:true,color:'#7FA8C9',
+tip:'Минтай не передерживай: 25 минут хватает. Сметанный соус не даст рыбе высохнуть.',
+ing:[['Минтай (филе)',180,'г',F],['Картофель',150,'г',V],['Морковь',60,'г',V],['Лук репчатый',40,'г',V],['Сметана 15%',20,'г',D],['Масло подсолнечное',5,'мл',S],['Укроп',5,'г',V]],
+steps:[['Картофель тонкими кружками, морковь на тёрке, лук полукольцами',8,'prep'],['Рыбу посоли и смажь сметаной',3,'prep'],['Запекай рыбу на овощной подушке при 190°',25,'cook']]},
+{id:'kasha',name:'Рисовая каша на молоке с вареньем',short:'Рисовая каша',slot:'Завтрак',kcal:380,p:12,f:10,c:60,time:25,method:'stove',tags:['домашнее','без глютена'],fridge:3,freezer:false,color:'#C9B08A',
+tip:'Сначала рис в воде, потом молоко — так он разварится быстрее и не пригорит.',
+ing:[['Рис круглозёрный',60,'г',G],['Молоко 1,5%',200,'мл',D],['Сахар',10,'г',G],['Масло сливочное',5,'г',D],['Варенье малиновое',20,'г',G]],
+steps:[['Промой рис и залей стаканом воды',2,'prep'],['Вари до впитывания воды',8,'cook'],['Влей горячее молоко и томи с сахаром',12,'cook']]},
+{id:'bliny',name:'Блины с творогом',short:'Блины с творогом',slot:'Завтрак',kcal:450,p:22,f:16,c:54,time:40,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#D98E3E',
+tip:'Испеки стопку заранее и заморозь с пергаментом между блинами. Начинку добавляй после разморозки.',
+ing:[['Мука пшеничная',60,'г',G],['Молоко 1,5%',150,'мл',D],['Яйцо С1',1,'шт',D],['Творог 9%',80,'г',D],['Сахар',10,'г',G],['Масло подсолнечное',5,'мл',S]],
+steps:[['Замеси тесто: мука, молоко, яйцо, сахар — без комков',5,'prep'],['Дай тесту постоять, пока греется сковорода',3,'prep'],['Творог разомни с ложкой сахара для начинки',3,'prep'],['Испеки тонкие блины',18,'cook'],['Заверни творог конвертиками и подрумянь',5,'cook']]},
+{id:'schi',name:'Щи из свежей капусты с говядиной',short:'Щи',slot:'Обед',kcal:350,p:26,f:16,c:26,time:70,method:'stove',tags:['домашнее','суп','морозилка'],fridge:4,freezer:true,color:'#C9A050',
+tip:'Как и борщ, щи на следующий день вкуснее. Сметану добавляй в тарелку, а не в кастрюлю.',
+ing:[['Говядина (мякоть)',110,'г',M],['Капуста белокочанная',120,'г',V],['Картофель',70,'г',V],['Морковь',40,'г',V],['Лук репчатый',30,'г',V],['Томатная паста',15,'г',S],['Масло подсолнечное',5,'мл',S],['Сметана 15%',15,'г',D],['Укроп',5,'г',V],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Капусту нашинкуй, картофель кубиком, лук и морковь измельчи',8,'prep'],['Свари бульон, мясо достань и нарежь',45,'cook'],['Сделай зажарку с томатной пастой',7,'cook'],['Собери щи: картофель, капуста, зажарка, мясо, лавровый лист',10,'cook']]},
+{id:'rassolnik',name:'Рассольник с перловкой и солёными огурцами',short:'Рассольник',slot:'Обед',kcal:380,p:24,f:14,c:38,time:75,method:'stove',tags:['домашнее','суп','морозилка'],fridge:4,freezer:true,color:'#A89A5A',
+tip:'Перловку замочи с утра — тогда она сварится за 40 минут. Рассол вливай в конце и прокипяти.',
+ing:[['Говядина (мякоть)',100,'г',M],['Перловка',40,'г',G],['Огурцы солёные',60,'г',V],['Картофель',70,'г',V],['Морковь',40,'г',V],['Лук репчатый',30,'г',V],['Рассол огуречный',50,'мл',S],['Томатная паста',10,'г',S],['Масло подсолнечное',5,'мл',S],['Сметана 15%',15,'г',D],['Укроп',5,'г',V]],
+steps:[['Перловку промой, огурцы нарежь соломкой, овощи кубиком',8,'prep'],['Свари бульон с перловкой до мягкости',45,'cook'],['Припусти огурцы с зажаркой отдельно',8,'cook'],['Соедини всё, влей рассол и прокипяти 5 минут',9,'cook']]},
+{id:'goroh',name:'Гороховый суп с копчёными рёбрышками',short:'Гороховый суп',slot:'Обед',kcal:450,p:28,f:18,c:42,time:80,method:'stove',tags:['домашнее','суп','морозилка'],fridge:4,freezer:true,color:'#D9B45F',
+tip:'Горох замочи на 2 часа — разварится быстрее. Копчёности дают дым без лишних усилий.',
+ing:[['Горох колотый',70,'г',G],['Рёбрышки копчёные',80,'г',M],['Картофель',60,'г',V],['Морковь',40,'г',V],['Лук репчатый',30,'г',V],['Масло подсолнечное',5,'мл',S],['Лавровый лист',0.2,'шт',SP],['Перец чёрный молотый',1,'г',SP]],
+steps:[['Горох промой, овощи нарежь кубиком',6,'prep'],['Вари горох с рёбрышками до разваривания',55,'cook'],['Добавь картофель и зажарку, доведи до готовности',14,'cook']]},
+{id:'frikadelki',name:'Суп с фрикадельками и вермишелью',short:'Суп с фрикадельками',slot:'Обед',kcal:330,p:22,f:12,c:32,time:40,method:'stove',tags:['домашнее','суп','быстро'],fridge:3,freezer:false,color:'#E8C87A',
+tip:'Фрикадельки кидай в кипящий бульон по одной — останутся круглыми и нежными.',
+ing:[['Фарш домашний (свинина+говядина)',100,'г',M],['Вермишель',30,'г',G],['Картофель',60,'г',V],['Морковь',30,'г',V],['Лук репчатый',30,'г',V],['Яйцо С1',0.2,'шт',D],['Масло подсолнечное',3,'мл',S],['Укроп',5,'г',V],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Фарш смешай с луком и яйцом, скатай шарики; овощи нарежь',8,'prep'],['Вари картофель и морковь в бульоне',12,'cook'],['Опусти фрикадельки, вари 8 минут, добавь вермишель',10,'cook']]},
+{id:'zharkoe',name:'Жаркое по-домашнему с картошкой',short:'Жаркое',slot:'Ужин',kcal:520,p:30,f:22,c:48,time:60,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#8A5A33',
+tip:'Туши в казане или утятнице — картошка пропитается мясным соком и не развалится.',
+ing:[['Свинина (лопатка)',130,'г',M],['Картофель',220,'г',V],['Морковь',50,'г',V],['Лук репчатый',40,'г',V],['Томатная паста',15,'г',S],['Масло подсолнечное',8,'мл',S],['Чеснок',5,'г',V],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Мясо нарежь кубиком, картофель крупными дольками, овощи измельчи',9,'prep'],['Обжарь мясо до корочки, добавь лук и морковь',10,'cook'],['Туши с томатной пастой под крышкой 25 минут',25,'cook'],['Добавь картофель и чеснок, туши до мягкости',15,'cook']]},
+{id:'gulyash',name:'Гуляш с подливой и картофельным пюре',short:'Гуляш с пюре',slot:'Ужин',kcal:560,p:32,f:24,c:50,time:60,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#7A4A2A',
+tip:'Подлива загустеет, если обвалять мясо в муке перед обжаркой. Замораживай гуляш отдельно от пюре.',
+ing:[['Говядина (мякоть)',130,'г',M],['Картофель',180,'г',V],['Молоко 1,5%',40,'мл',D],['Масло сливочное',5,'г',D],['Лук репчатый',40,'г',V],['Томатная паста',20,'г',S],['Мука пшеничная',10,'г',G],['Масло подсолнечное',7,'мл',S],['Лавровый лист',0.2,'шт',SP]],
+steps:[['Мясо нарежь соломкой, обваляй в муке; лук измельчи, картофель почисти',9,'prep'],['Обжарь мясо с луком до румяности',8,'cook'],['Туши с томатной пастой и водой под крышкой',30,'cook'],['Свари картофель и разомни с молоком и маслом',13,'cook']]},
+{id:'tefteli',name:'Тефтели «ёжики» в сметанном соусе с рисом',short:'Тефтели с рисом',slot:'Ужин',kcal:510,p:30,f:20,c:50,time:45,method:'stove',tags:['домашнее','морозилка'],fridge:4,freezer:true,color:'#B5722F',
+tip:'Рис в фарше отваривай до полуготовности — «ёжики» останутся сочными и не расползутся.',
+ing:[['Фарш домашний (свинина+говядина)',120,'г',M],['Рис круглозёрный',60,'г',G],['Лук репчатый',30,'г',V],['Сметана 15%',20,'г',D],['Томатная паста',15,'г',S],['Мука пшеничная',10,'г',G],['Масло подсолнечное',5,'мл',S]],
+steps:[['Рис отварите до полуготовности, смешай с фаршем и луком, скатай шарики',10,'prep'],['Обжарь тефтели до корочки',8,'cook'],['Туши в сметанно-томатном соусе под крышкой',20,'cook']]},
+{id:'percy',name:'Фаршированные перцы с мясом и рисом',short:'Фаршированные перцы',slot:'Ужин',kcal:480,p:28,f:18,c:48,time:60,method:'oven',tags:['домашнее','духовка','морозилка'],fridge:4,freezer:true,color:'#C23B2E',
+tip:'Перцы бери мясистые и ровные — устойчиво стоят в форме. Замораживай сырыми: потом сразу в духовку.',
+ing:[['Перец болгарский',2,'шт',V],['Фарш домашний (свинина+говядина)',110,'г',M],['Рис круглозёрный',40,'г',G],['Лук репчатый',30,'г',V],['Морковь',40,'г',V],['Томатная паста',15,'г',S],['Сметана 15%',15,'г',D],['Масло подсолнечное',5,'мл',S]],
+steps:[['Перцы очисти, рис отварите до полуготовности, смешай с фаршем и луком',12,'prep'],['Нафаршируй перцы, поставь в форму',5,'prep'],['Залей томатно-сметанным соусом, запекай при 180°',40,'cook']]},
+{id:'pelmeni',name:'Пельмени домашние (лепим впрок)',short:'Пельмени',slot:'Ужин',kcal:550,p:28,f:22,c:56,time:60,method:'stove',tags:['домашнее','морозилка'],fridge:2,freezer:true,color:'#D9CDB4',
+tip:'Лепи сразу двойную партию: сырые разложи на доске, заморозь, потом ссыпь в пакет. Вари из морозилки 7–8 минут.',
+ing:[['Мука пшеничная',60,'г',G],['Яйцо С1',0.5,'шт',D],['Фарш домашний (свинина+говядина)',110,'г',M],['Лук репчатый',40,'г',V],['Сметана 15%',15,'г',D],['Масло сливочное',5,'г',D],['Лавровый лист',0.2,'шт',SP],['Перец чёрный молотый',1,'г',SP]],
+steps:[['Замеси тесто, дай отдохнуть; фарш смешай с луком и водой',12,'prep'],['Раскатай тесто, вырежи кружки, слепи пельмени',25,'prep'],['Вари в кипятке с лавровым листом 7–8 минут после всплытия',10,'cook']]},
+{id:'lenivareniki',name:'Ленивые вареники со сметаной',short:'Ленивые вареники',slot:'Завтрак',kcal:400,p:26,f:12,c:44,time:25,method:'stove',tags:['домашнее','морозилка','быстро'],fridge:3,freezer:true,color:'#E8D9BC',
+tip:'Сырые вареники заморозь на доске — утром кидай прямо в кипяток, 3 минуты после всплытия.',
+ing:[['Творог 9%',180,'г',D],['Яйцо С1',0.5,'шт',D],['Мука пшеничная',30,'г',G],['Сахар',10,'г',G],['Сметана 15%',15,'г',D],['Масло сливочное',5,'г',D]],
+steps:[['Творог разомни с яйцом, сахаром и мукой, скатай колбаску, нарежь',9,'prep'],['Вари в кипятке 3 минуты после всплытия',6,'cook'],['Подай со сметаной и растопленным маслом',2,'cook']]},
+{id:'draniki',name:'Драники со сметаной',short:'Драники',slot:'Завтрак',kcal:430,p:12,f:20,c:48,time:30,method:'stove',tags:['домашнее','быстро'],fridge:3,freezer:false,color:'#C98A4B',
+tip:'Картофель три прямо перед жаркой и отожми сок — драники будут хрустящими, а не серыми.',
+ing:[['Картофель',250,'г',V],['Лук репчатый',30,'г',V],['Яйцо С1',0.5,'шт',D],['Мука пшеничная',20,'г',G],['Масло подсолнечное',10,'мл',S],['Сметана 15%',20,'г',D]],
+steps:[['Картофель и лук натри на мелкой тёрке, отожми сок',8,'prep'],['Добавь яйцо и муку, перемешай',3,'prep'],['Жарь оладьи на разогретом масле по 3 минуты с каждой стороны',14,'cook']]},
+{id:'oladi',name:'Оладьи на кефире пышные',short:'Оладьи',slot:'Завтрак',kcal:420,p:14,f:14,c:58,time:25,method:'stove',tags:['домашнее','морозилка','быстро'],fridge:3,freezer:true,color:'#D9A05B',
+tip:'Кефир комнатной температуры и не мешай тесто после соды — оладьи поднимутся как пух.',
+ing:[['Мука пшеничная',70,'г',G],['Кефир 1%',150,'мл',D],['Яйцо С1',0.5,'шт',D],['Сахар',12,'г',G],['Сода',2,'г',G],['Масло подсолнечное',6,'мл',S],['Варенье малиновое',20,'г',G]],
+steps:[['Смешай кефир с яйцом и сахаром, всыпь муку с содой, дай постоять',8,'prep'],['Жарь на среднем огне под крышкой до румяности',12,'cook']]},
+{id:'ovskasha',name:'Овсяная каша на молоке с маслом',short:'Овсяная каша',slot:'Завтрак',kcal:360,p:12,f:10,c:54,time:20,method:'stove',tags:['домашнее','быстро'],fridge:3,freezer:false,color:'#E8D9BC',
+tip:'Хлопья долгой варки дают кремовую текстуру. Кашу храни до 3 дней, разогревай с ложкой молока.',
+ing:[['Овсяные хлопья (долгая варка)',60,'г',G],['Молоко 1,5%',200,'мл',D],['Сахар',8,'г',G],['Масло сливочное',5,'г',D],['Варенье малиновое',20,'г',G]],
+steps:[['Доведи молоко до кипения, всыпь хлопья и сахар',3,'prep'],['Вари на тихом огне, помешивая, до кремовости',12,'cook']]},
+{id:'zharkartofel',name:'Жареная картошка с грибами и луком',short:'Картошка с грибами',slot:'Ужин',kcal:480,p:12,f:22,c:56,time:35,method:'stove',tags:['домашнее','быстро'],fridge:3,freezer:false,color:'#E8C87A',
+tip:'Жарь на широкой сковороде в один слой и не мешай первые 5 минут — появится корочка.',
+ing:[['Картофель',250,'г',V],['Шампиньоны',100,'г',V],['Лук репчатый',40,'г',V],['Масло подсолнечное',10,'мл',S],['Укроп',5,'г',V],['Чеснок',3,'г',V]],
+steps:[['Картофель соломкой, грибы пластинками, лук полукольцами',8,'prep'],['Обжарь грибы до испарения влаги, добавь лук',7,'cook'],['Жарь картофель до корочки, в конце чеснок и укроп',15,'cook']]},
+{id:'ribkotlety',name:'Рыбные котлеты с рисом',short:'Рыбные котлеты',slot:'Ужин',kcal:440,p:30,f:16,c:42,time:40,method:'stove',tags:['домашнее','морозилка'],fridge:3,freezer:true,color:'#D9A05B',
+tip:'Фарш из минтая отожми и отбей — котлеты будут держать форму. Замораживай сырыми.',
+ing:[['Минтай (филе)',160,'г',F],['Рис круглозёрный',50,'г',G],['Лук репчатый',30,'г',V],['Яйцо С1',0.3,'шт',D],['Сухари панировочные',15,'г',G],['Масло подсолнечное',7,'мл',S]],
+steps:[['Рис отварите, рыбу и лук измельчи в фарш, смешай с яйцом',10,'prep'],['Слепи котлеты, обваляй в сухарях',5,'prep'],['Обжарь до корочки, доведи под крышкой',15,'cook']]},
+{id:'pechen',name:'Куриная печень в сметане с гречкой',short:'Печень в сметане',slot:'Обед',kcal:470,p:32,f:18,c:42,time:30,method:'stove',tags:['домашнее','быстро'],fridge:3,freezer:false,color:'#8A4B2D',
+tip:'Печень не передерживай: 7–8 минут достаточно, иначе станет резиновой. Солить — в конце.',
+ing:[['Печень куриная',150,'г',M],['Гречка ядрица',60,'г',G],['Лук репчатый',40,'г',V],['Сметана 15%',20,'г',D],['Масло подсолнечное',6,'мл',S],['Мука пшеничная',5,'г',G],['Перец чёрный молотый',1,'г',SP]],
+steps:[['Печень обсуши, лук нарежь; гречку поставь вариться',7,'prep'],['Обжарь печень с луком 5 минут',5,'cook'],['Добавь сметану и муку, томи 5 минут; гречка готова',8,'cook']]},
+{id:'vinegret',name:'Винегрет с солёным огурцом и горошком',short:'Винегрет',slot:'Обед',kcal:280,p:6,f:12,c:36,time:40,method:'stove',tags:['домашнее','салат','постное'],fridge:3,freezer:false,color:'#9E2B3E',
+tip:'Овощи вари в мундире и остуди перед нарезкой — винегрет не потечёт. Храни до 3 дней.',
+ing:[['Свёкла',100,'г',V],['Картофель',80,'г',V],['Морковь',50,'г',V],['Огурцы солёные',50,'г',V],['Горошек зелёный консерв.',40,'г',G],['Лук репчатый',20,'г',V],['Масло подсолнечное',8,'мл',S]],
+steps:[['Овощи отварите в мундире, остуди и очисти',25,'cook'],['Нарежь всё кубиком, огурец отожми',8,'prep'],['Смешай с горошком, луком и маслом',4,'prep']]},
+{id:'olivie',name:'Оливье с докторской колбасой',short:'Оливье',slot:'Обед',kcal:420,p:16,f:28,c:24,time:45,method:'stove',tags:['домашнее','салат'],fridge:2,freezer:false,color:'#E8A8A0',
+tip:'Заправляй майонезом только ту часть, что съешь сегодня — остальное хранится дольше без заправки.',
+ing:[['Картофель',100,'г',V],['Морковь',50,'г',V],['Яйцо С1',1,'шт',D],['Колбаса варёная «Докторская»',80,'г',M],['Горошек зелёный консерв.',40,'г',G],['Огурцы солёные',40,'г',V],['Майонез',30,'г',S],['Лук репчатый',15,'г',V]],
+steps:[['Картофель, морковь и яйца отварите, остуди',25,'cook'],['Нарежь всё кубиком, огурец отожми',10,'prep'],['Смешай с горошком и майонезом',4,'prep']]},
+{id:'beef',name:'Говядина с рисом в терияки',short:'Говядина с рисом',slot:'Обед',kcal:590,p:52,f:18,c:52,time:40,method:'stove',tags:['острое','морозилка'],fridge:4,freezer:true,color:'#8A4B2D',
+tip:'Разогревай с 1 ст. л. воды под крышкой — рис снова станет мягким, как свежий.',
+ing:[['Фарш говяжий постный (из вырезки)',150,'г',M],['Рис басмати',70,'г',G],['Соус терияки',25,'мл',S],['Кунжутное масло',5,'мл',S],['Зелёный лук',10,'г',V],['Чеснок',5,'г',V],['Имбирь свежий',3,'г',V],['Кунжут белый',3,'г',SP],['Хлопья чили',1,'г',SP]],
+steps:[['Промой рис до прозрачной воды, залей 1:1,5 и посоли',3,'prep'],['Фарш замаринуй в терияки с тёртым имбирём и чесноком',5,'prep'],['Нарежь зелёный лук кольцами',2,'prep'],['Вари рис под крышкой на тихом огне',15,'cook'],['Обжарь фарш на сильном огне, разбивая лопаткой',8,'cook'],['Соедини рис с фаршем, прогрей с остатками соуса, посыпь кунжутом и чили',4,'cook']]},
+{id:'burrito',name:'Буррито с курицей, беконом и ранч',short:'Буррито',slot:'Ужин',kcal:608,p:58,f:24,c:40,time:35,method:'stove',tags:['морозилка','хит'],fridge:4,freezer:true,color:'#C05A28',
+tip:'Заворачивай в фольгу перед заморозкой — так тортилья не сохнет. Разогрев: 3 мин в микроволновке без фольги.',
+ing:[['Грудка куриная (филе)',130,'г',M],['Бекон «Мираторг» мраморный',25,'г',M],['Тортилья пшеничная 25 см',1,'шт',G],['Рис басмати',40,'г',G],['Фасоль красная консерв.',40,'г',G],['Сыр чеддер',30,'г',D],['Соус ранч',20,'мл',S],['Оливковое масло',5,'мл',S],['Паприка копчёная',2,'г',SP]],
+steps:[['Курицу нарежь полосками, смешай с паприкой',6,'prep'],['Натри сыр, слей фасоль, достань тортильи',4,'prep'],['Отвари рис до готовности',12,'cook'],['Обжарь курицу с беконом до румяности',8,'cook'],['Собери буррито: рис, фасоль, курица, сыр, ранч — и подрумянь швом вниз',4,'cook']]},
+{id:'pasta',name:'Паста-запеканка с пепперони',short:'Паста-запеканка',slot:'Ужин',kcal:786,p:46,f:34,c:72,time:50,method:'oven',tags:['духовка','морозилка'],fridge:4,freezer:true,color:'#B03A2E',
+tip:'Слегка недоваривай пенне — в духовке она дойдёт и не раскиснет при разогреве.',
+ing:[['Фарш говяжий постный (из вырезки)',100,'г',M],['Паста пенне',90,'г',G],['Пепперони (нарезка)',25,'г',M],['Моцарелла для пиццы',45,'г',D],['Томатный соус пассата',80,'мл',S],['Лук репчатый',30,'г',V],['Чеснок',5,'г',V],['Орегано сушёный',2,'г',SP],['Оливковое масло',5,'мл',S]],
+steps:[['Нарежь лук и чеснок мелко',4,'prep'],['Смешай пассату с орегано',3,'prep'],['Собери слоями: паста, фарш, соус, моцарелла, пепперони',5,'prep'],['Отвари пенне на 2 минуты меньше, чем на пачке',8,'cook'],['Обжарь фарш с луком и чесноком',7,'cook'],['Запекай при 200° до золотой корочки',20,'cook']]},
+{id:'oats',name:'Овсянка ночная с бананом и арахисовой пастой',short:'Овсянка',slot:'Завтрак',kcal:545,p:22,f:21,c:64,time:10,method:'cold',tags:['без плиты','5 минут'],fridge:5,freezer:false,color:'#D99A2B',
+tip:'Банан и пасту добавляй утром — за ночь они темнеют. Стоит в банке до 5 дней.',
+ing:[['Овсяные хлопья (долгая варка)',70,'г',G],['Молоко 1,5%',200,'мл',D],['Банан',1,'шт',V],['Арахисовая паста (без сахара)',12,'г',S],['Мёд цветочный',5,'г',G],['Корица молотая',1,'г',SP]],
+steps:[['Смешай в банке хлопья, молоко, мёд и корицу',4,'prep'],['Закрой крышкой, встряхни и распредели по банкам',3,'prep'],['Убери в холодильник на ночь (минимум 4 часа)',0,'cook']]},
+{id:'buckwheat',name:'Курица терияки с гречкой и брокколи',short:'Курица с гречкой',slot:'Обед',kcal:545,p:48,f:16,c:50,time:35,method:'stove',tags:['без глютена','морозилка'],fridge:4,freezer:true,color:'#7C9B67',
+tip:'Брокколи бросай в кипяток на 3 минуты и сразу в ледяную воду — останется зелёной и хрустящей.',
+ing:[['Грудка куриная (филе)',150,'г',M],['Гречка ядрица',70,'г',G],['Брокколи',100,'г',V],['Соус терияки',25,'мл',S],['Кунжут белый',3,'г',SP],['Оливковое масло',5,'мл',S]],
+steps:[['Нарежь курицу кубиком',5,'prep'],['Разбери брокколи на соцветия',3,'prep'],['Промой гречку',2,'prep'],['Вари гречку 1:2 под крышкой',15,'cook'],['Обжарь курицу, влей терияки, добавь брокколи и кунжут',7,'cook']]},
+{id:'salmon',name:'Лосось с картофелем и лимоном',short:'Лосось с картофелем',slot:'Ужин',kcal:610,p:42,f:28,c:44,time:45,method:'oven',tags:['духовка','без глютена'],fridge:3,freezer:true,color:'#E07A5F',
+tip:'Рыбу храни максимум 3 дня в холодильнике. Разогревай на сковороде под крышкой, не в микроволновке.',
+ing:[['Лосось (филе на коже)',150,'г',F],['Картофель',200,'г',V],['Лимон',0.25,'шт',V],['Укроп',5,'г',V],['Чеснок',5,'г',V],['Оливковое масло',8,'мл',S]],
+steps:[['Картофель нарежь дольками, смешай с маслом и чесноком',6,'prep'],['Лимон кружочками, укроп поруби',2,'prep'],['Смажь рыбу маслом, выложи на противень с лимоном',2,'prep'],['Запекай всё на одном противне при 200°',25,'cook']]},
+{id:'turkey',name:'Индейка с булгуром и овощами',short:'Индейка с булгуром',slot:'Обед',kcal:520,p:45,f:14,c:52,time:30,method:'stove',tags:['быстро','морозилка'],fridge:4,freezer:true,color:'#A8842C',
+tip:'Булгур не промывают — так он останется рассыпчатым. Цукини добавляй последними, чтобы не расползся.',
+ing:[['Филе индейки',150,'г',M],['Булгур',70,'г',G],['Цукини',80,'г',V],['Перец болгарский',60,'г',V],['Томатная паста',20,'г',S],['Паприка копчёная',2,'г',SP],['Оливковое масло',5,'мл',S]],
+steps:[['Нарежь индейку кубиком',5,'prep'],['Цукини полукружьями, перец полосками',5,'prep'],['Залей булгур кипятком 1:2',12,'cook'],['Обжарь индейку с овощами и томатной пастой',6,'cook']]},
+{id:'casserole',name:'Творожная запеканка с ягодами',short:'Запеканка',slot:'Завтрак',kcal:380,p:35,f:12,c:32,time:45,method:'oven',tags:['духовка','морозилка'],fridge:4,freezer:true,color:'#8E5B9E',
+tip:'Дай полностью остыть перед нарезкой — иначе крошится. Ягоды не размораживай, кидай замороженными.',
+ing:[['Творог 5% мягкий',150,'г',D],['Яйцо С1',1,'шт',D],['Манка',20,'г',G],['Ягоды замороженные (смесь)',50,'г',V],['Мёд цветочный',8,'г',G],['Ванилин',1,'г',SP]],
+steps:[['Пробей творог с яйцом, мёдом и манкой до гладкости',6,'prep'],['Вмешай ягоды лопаткой',3,'prep'],['Смажь форму, вылей массу, разровняй',3,'prep'],['Запекай при 180° до румяного верха',30,'cook']]},
+{id:'muffins',name:'Яичные маффины со шпинатом',short:'Яичные маффины',slot:'Завтрак',kcal:320,p:26,f:20,c:8,time:30,method:'oven',tags:['духовка','без глютена'],fridge:4,freezer:false,color:'#D9A62B',
+tip:'Вкусны и холодными — идеальный завтрак в дорогу. Храни до 4 дней, не замораживай.',
+ing:[['Яйцо С1',3,'шт',D],['Шпинат свежий',40,'г',V],['Сыр чеддер',20,'г',D],['Молоко 1,5%',30,'мл',D],['Помидоры черри',40,'г',V]],
+steps:[['Взбей яйца с молоком и щепоткой соли',3,'prep'],['Шпинат поруби, черри половинками, сыр натри',4,'prep'],['Разлей по силиконовым формам, добавь начинку',3,'prep'],['Запекай при 180° до пышности',18,'cook']]},
+{id:'chili',name:'Чили кон карне с фасолью и рисом',short:'Чили кон карне',slot:'Ужин',kcal:560,p:44,f:20,c:48,time:45,method:'stove',tags:['острое','морозилка'],fridge:4,freezer:true,color:'#A83226',
+tip:'На второй день вкуснее — специи раскрываются. Замораживается идеально, до 2 месяцев.',
+ing:[['Фарш говяжий постный (из вырезки)',130,'г',M],['Фасоль красная консерв.',80,'г',G],['Томаты резаные (в с/с)',100,'г',G],['Рис басмати',40,'г',G],['Лук репчатый',40,'г',V],['Перец болгарский',50,'г',V],['Томатная паста',15,'г',S],['Хлопья чили',2,'г',SP],['Кумин (зира)',2,'г',SP]],
+steps:[['Нарежь лук и перец',6,'prep'],['Смешай чили с кумином, слей фасоль',4,'prep'],['Обжарь фарш с луком до румяности',8,'cook'],['Туши с томатами, пастой и фасолью; рис варится параллельно',24,'cook']]},
+{id:'cutlets',name:'Куриные котлеты с пюре из цветной капусты',short:'Куриные котлеты',slot:'Ужин',kcal:480,p:42,f:24,c:22,time:40,method:'oven',tags:['низкоуглеводное','морозилка'],fridge:4,freezer:true,color:'#6B8F5A',
+tip:'Пюре из цветной капусты при разогреве может дать воду — просто слей и перемешай.',
+ing:[['Фарш куриный',160,'г',M],['Цветная капуста',200,'г',V],['Яйцо С1',0.5,'шт',D],['Лук репчатый',30,'г',V],['Сливки 10%',30,'мл',D],['Сухари панировочные',15,'г',G],['Оливковое масло',5,'мл',S]],
+steps:[['Вымеси фарш с тёртым луком, яйцом и сухарями',6,'prep'],['Слепи котлеты мокрыми руками',4,'prep'],['Разбери капусту на соцветия',2,'prep'],['Запекай котлеты при 200°; капусту отваривай рядом',18,'cook'],['Пробей капусту со сливками в пюре',6,'cook']]},
+{id:'shrimp',name:'Боул с креветками, рисом и авокадо',short:'Боул с креветками',slot:'Обед',kcal:510,p:38,f:18,c:46,time:25,method:'stove',tags:['быстро'],fridge:3,freezer:false,color:'#E58A6A',
+tip:'Авокадо нарежь в день подачи и сбрызни лаймом. Креветки готовятся 3 минуты — не передержи.',
+ing:[['Креветки очищенные',150,'г',F],['Рис басмати',60,'г',G],['Авокадо',0.5,'шт',V],['Огурец',60,'г',V],['Соевый соус',15,'мл',S],['Лайм',0.25,'шт',V],['Кунжут белый',3,'г',SP]],
+steps:[['Промой рис и поставь вариться',2,'prep'],['Нарежь авокадо веером, огурец кружками',4,'prep'],['Выжми лайм, подготовь соевый соус',2,'prep'],['Вари рис до готовности',12,'cook'],['Обжарь креветки по 1,5 мин с каждой стороны',3,'cook']]}
+];
+var BY_ID={};DISHES.forEach(function(d){BY_ID[d.id]=d;});
+
+var LIGHT={
+kotlety:{kcal:460,p:40,f:14,c:42,method:'oven',note:'Куриный фарш вместо свинины, котлеты запекаем, пюре без сливочного масла'},
+borsch:{kcal:370,p:32,f:14,c:30,note:'Постная говядина, сметана 10%, зажарки и масла вдвое меньше'},
+plov:{kcal:480,p:40,f:12,c:58,note:'Грудка вместо бедра, масла вдвое меньше, моркови больше'},
+chickenpot:{kcal:520,p:44,f:16,c:44,note:'Снимаем кожу с голеней, масла вдвое меньше'},
+flot:{kcal:450,p:40,f:12,c:50,note:'Куриный фарш, масла вдвое меньше, макароны из твёрдых сортов'},
+syrniki:{kcal:330,p:32,f:8,c:34,method:'oven',note:'Творог 2%, запекаем вместо жарки, сахара вдвое меньше'},
+kupech:{kcal:450,p:36,f:12,c:50,note:'Куриный фарш, масла вдвое меньше'},
+golubcy:{kcal:420,p:34,f:12,c:42,note:'Куриный фарш, сметана 10%, масла меньше'},
+omlet:{kcal:320,p:26,f:20,c:10,note:'Без сливочного масла — на антипригарной сковороде'},
+sup:{kcal:280,p:26,f:7,c:28,note:'Снимаем кожу с окорочка, вермишели меньше'},
+cabbage:{kcal:320,p:32,f:10,c:24,note:'Масла вдвое меньше — капуста тушится в собственном соку'},
+mintai:{kcal:390,p:36,f:11,c:32,note:'Сметана 10%, без масла'},
+kasha:{kcal:320,p:20,f:7,c:48,note:'Без сахара и варенья, добавляем творог 2% в тарелку'},
+bliny:{kcal:360,p:28,f:10,c:44,note:'Цельнозерновая мука, творог 2%, без сахара'},
+schi:{kcal:310,p:28,f:11,c:25,note:'Постная говядина, сметана 10%, масла меньше'},
+rassolnik:{kcal:340,p:26,f:10,c:36,note:'Постная говядина, сметана 10%, масла меньше'},
+goroh:{kcal:380,p:32,f:10,c:42,note:'Куриная грудка вместо копчёных рёбрышек'},
+frikadelki:{kcal:290,p:26,f:8,c:30,note:'Куриный фарш, вермишели меньше'},
+zharkoe:{kcal:440,p:36,f:14,c:44,note:'Говядина вместо свинины, масла вдвое меньше'},
+gulyash:{kcal:470,p:38,f:14,c:48,note:'Постная говядина, пюре без сливочного масла'},
+tefteli:{kcal:420,p:38,f:12,c:44,note:'Куриный фарш, соус на сметане 10%'},
+percy:{kcal:420,p:34,f:12,c:46,note:'Куриный фарш, соус на сметане 10%'},
+pelmeni:{kcal:450,p:34,f:14,c:50,note:'Куриный фарш, тонкое тесто, йогурт вместо сметаны'},
+lenivareniki:{kcal:330,p:30,f:8,c:38,note:'Творог 2%, муки меньше, сметана 10%'},
+draniki:{kcal:320,p:14,f:10,c:44,method:'oven',note:'Запекаем в духовке вместо жарки, масла вдвое меньше'},
+oladi:{kcal:330,p:22,f:8,c:46,note:'Цельнозерновая мука, без сахара, творог 2% в тесто'},
+ovskasha:{kcal:320,p:20,f:7,c:46,note:'Без варенья и сахара, добавляем творог 2%'},
+zharkartofel:{kcal:350,p:14,f:10,c:50,method:'oven',note:'Запекаем с грибами, масла вдвое меньше'},
+ribkotlety:{kcal:380,p:34,f:10,c:40,method:'oven',note:'Запекаем вместо жарки, масла меньше'},
+pechen:{kcal:430,p:34,f:14,c:40,note:'Сметана 10%, масла вдвое меньше'},
+vinegret:{kcal:260,p:12,f:8,c:34,note:'Масла вдвое меньше, добавляем фасоль для белка'},
+olivie:{kcal:300,p:26,f:10,c:26,note:'Грудка вместо колбасы, йогурт с горчицей вместо майонеза'},
+beef:{kcal:520,p:54,f:12,c:50,note:'Масла меньше, риса 60 г вместо 70'},
+burrito:{kcal:520,p:60,f:16,c:40,note:'Без бекона, сыра меньше, йогурт вместо ранча'},
+pasta:{kcal:560,p:48,f:20,c:56,note:'Пепперони и сыра меньше, томатов больше'},
+oats:{kcal:430,p:30,f:12,c:54,note:'Арахисовой пасты вдвое меньше, добавляем творог 2%'},
+buckwheat:{kcal:500,p:50,f:12,c:48,note:'Масла меньше, гречки 60 г'},
+salmon:{kcal:560,p:44,f:22,c:44,note:'Масла меньше — рыба запекается в собственном жире'},
+turkey:{kcal:490,p:46,f:11,c:50,note:'Масла меньше, овощей больше'},
+casserole:{kcal:340,p:36,f:8,c:30,note:'Творог 2%, без мёда — только ягоды'},
+muffins:{kcal:290,p:28,f:16,c:8,note:'Сыра меньше, молоко 1,5%'},
+chili:{kcal:500,p:46,f:14,c:46,note:'Постный фарш, масла меньше'},
+cutlets:{kcal:440,p:44,f:18,c:20,note:'Масла меньше, сливок меньше'},
+shrimp:{kcal:470,p:40,f:14,c:44,note:'Авокадо 1/4, риса меньше'}
+};
+
+var PRESETS={
+cut:{sel:{mintai:7,cabbage:7,casserole:7,borsch:7},light:['mintai','cabbage','casserole','borsch'],msg:'Неделя для похудения: много белка, мало лишнего жира 💪'},
+home:{sel:{kotlety:7,borsch:7,syrniki:7,cabbage:7},light:[],msg:'Домашняя неделя: котлеты, борщ, сырники и капуста 🏠'},
+protein:{sel:{buckwheat:7,cutlets:7,muffins:7,casserole:7},light:[],msg:'Белковая неделя: максимум протеина'},
+nopot:{sel:{oats:7,casserole:7,salmon:7},light:[],msg:'Неделя без плиты — только духовка и холодильник'}
+};
+var SNACKS=[['Греческий йогурт 2% + ягоды',150],['Творог 2% 150 г',130],['2 яйца + огурец',170],['Яблоко + 15 г миндаля',170],['Протеиновый коктейль на воде',120],['Творог 2% 200 г + корица',180]];
+
+var ART={
+kotlety:['#F2EBD8',[['swirl','#E0D4B8',7,122],['meat','#C98A4B','#A86B33',2,34,22],['butter',150,124],['dots','#7C9B67',6,3],['herbs','#5F8F4A',8]]],
+borsch:['#8E2434',[['swirl','#A83240',9,58],['swirl','#A83240',8,130],['shreds','#E8D9BC',9],['strips','#6B1F2E',8,18,3],['coins','#E07A2E',5,4],['cubes','#F2E8D5',4],['dollop',120,90,16],['herbs','#5F8F4A',13]]],
+plov:['#E8C87A',[['grains','#F2D98C','#D9B45F',95],['strips','#E07A2E',10,21,4],['chunks','#A86B33','#8A5A33',6,16,14],['garlic'],['dots','#4A3B2A',10,1],['dots','#9E2B3E',6,1.6]]],
+chickenpot:['#F2EBD8',[['wedges',8],['drum',2],['dots','#C23B2E',11,1.2],['herbs','#5F7D4F',10]]],
+flot:['#E0C089',[['penne',24],['dots','#6B3A22',18,3],['rings','#F5F0E4',6,5],['dots','#241F19',8,0.8],['herbs','#5F8F4A',4]]],
+syrniki:['#F2EBD8',[['meat','#E0B077','#C98A4B',3,24,24],['dollop',164,118,12],['jam','#B03A4E'],['dots','#FFFFFF',20,1]]],
+kupech:['#C9A97C',[['dots','#8A5A33',120,2],['dots','#A87848',60,1.6],['dots','#5A2A1A',14,3],['dots','#E07A2E',10,2],['rings','#F5F0E4',5,5]]],
+golubcy:['#C96B4A',[['swirl','#E0906B',8,56],['swirl','#E0906B',7,132],['shreds','#E8D9BC',9],['meat','#8A5A33','#6B4A26',4,21,14],['swirl','#FBF7EC',3,96],['herbs','#5F8F4A',9]]],
+omlet:['#F2EBD8',[['fold','#F2D98C'],['dots','#C23B2E',8,3.4],['rings','#5F8F4A',7,3]]],
+sup:['#E8C87A',[['swirl','#F2D98C',9,52],['noodles',8],['coins','#E07A2E',6,5],['chunks','#E0B077','#C98A4B',5,14,12],['cubes','#F2E8D5',5],['herbs','#5F8F4A',11]]],
+cabbage:['#D9CDB4',[['shreds','#F2E8D5',16],['shreds','#E8D9BC',12],['strips','#D9A05B',6,30,11],['strips','#E07A2E',6,16,3.4],['herbs','#5F8F4A',8]]],
+mintai:['#E8D9BC',[['strips','#E07A2E',10,18,3.4],['rings','#F5F0E4',5,6],['fillet','#F5F0E4','#D9CDB4',-6],['swirl','#FBF7EC',4,66],['lemon',52,130],['herbs','#5F8F4A',8]]],
+kasha:['#F5F0E4',[['grains','#FFFFFF','#E8D9BC',80],['butter',120,88],['jam','#B03A4E'],['swirl','#FFFFFF',4,132]]],
+bliny:['#F2EBD8',[['crepes'],['dots','#FFFFFF',16,1],['swirl','#F2D98C',4,120]]],
+schi:['#C9A050',[['swirl','#D9B45F',8,56],['shreds','#E8D9BC',10],['coins','#E07A2E',5,4],['cubes','#F2E8D5',5],['dollop',120,90,14],['herbs','#5F8F4A',10]]],
+rassolnik:['#A89A5A',[['grains','#E8D9BC','#D9CDB4',60],['coins','#9EBF84',6,6],['cubes','#F2E8D5',5],['coins','#E07A2E',4,4],['dollop',120,90,14],['herbs','#5F8F4A',9]]],
+goroh:['#D9B45F',[['dots','#E8C87A',60,2.4],['chunks','#8A5A33','#6B4A26',5,18,14],['cubes','#F2E8D5',5],['swirl','#E8C87A',7,60],['herbs','#5F8F4A',8]]],
+frikadelki:['#E8C87A',[['swirl','#F2D98C',8,52],['meat','#C98A4B','#A86B33',4,12,10],['noodles',6],['coins','#E07A2E',5,4],['cubes','#F2E8D5',4],['herbs','#5F8F4A',9]]],
+zharkoe:['#8A5A33',[['swirl','#A86B33',8,60],['cubes','#E8C87A',8],['chunks','#6B3A22','#5A2A1A',6,18,15],['herbs','#5F8F4A',8]]],
+gulyash:['#F2EBD8',[['swirl','#E0D4B8',7,124],['chunks','#7A4A2A','#5A2A1A',7,18,15],['swirl','#9E3B2A',5,70],['herbs','#5F8F4A',7]]],
+tefteli:['#C96B4A',[['riceSide'],['meat','#B5722F','#8A5A33',3,20,15],['swirl','#FBF7EC',4,96],['herbs','#5F8F4A',8]]],
+percy:['#C96B4A',[['swirl','#E0906B',7,130],['peppers',3],['herbs','#5F8F4A',8]]],
+pelmeni:['#EFE6D2',[['dumplings',14,12],['dollop',180,120,12],['herbs','#5F8F4A',6],['dots','#241F19',6,0.8]]],
+lenivareniki:['#F2EBD8',[['dumplings',12,9],['dollop',170,116,13],['butter',60,120],['dots','#FFFFFF',12,1]]],
+draniki:['#F2EBD8',[['meat','#C98A4B','#A86B33',3,26,16],['dollop',168,116,13],['herbs','#5F8F4A',7]]],
+oladi:['#F2EBD8',[['meat','#D9A05B','#B5722F',4,18,14],['jam','#B03A4E'],['dollop',180,120,11]]],
+ovskasha:['#F5F0E4',[['grains','#FFFFFF','#E8D9BC',70],['butter',120,88],['jam','#B03A4E'],['swirl','#FFFFFF',4,132]]],
+zharkartofel:['#E8C87A',[['wedges',10],['coins','#D9CDB4',6,7],['rings','#F5F0E4',5,5],['herbs','#5F8F4A',8]]],
+ribkotlety:['#F2EBD8',[['riceSide'],['meat','#D9A05B','#B5722F',3,24,16],['lemon',190,50],['herbs','#5F8F4A',7]]],
+pechen:['#C9A97C',[['dots','#8A5A33',100,2],['chunks','#8A4B2D','#6B3A22',7,16,12],['rings','#F5F0E4',5,5],['swirl','#FBF7EC',4,96],['herbs','#5F8F4A',7]]],
+vinegret:['#E8D9BC',[['cubes','#9E2B3E',6],['cubes','#F2E8D5',5],['coins','#E07A2E',4,4],['coins','#9EBF84',4,5],['dots','#7C9B67',10,2.4],['rings','#F5F0E4',4,4]]],
+olivie:['#E8D9BC',[['cubes','#F5F0E4',6],['cubes','#E8A8A0',6],['coins','#E07A2E',4,4],['dots','#7C9B67',10,2.4],['coins','#9EBF84',4,5],['dollop',120,90,14],['herbs','#5F8F4A',6]]],
+beef:['#F2E8D5',[['grains','#FBF3E2','#E5D6B8',110],['strips','#6B3A22',7,36,13],['rings','#5F8F4A',9,3],['dots','#F5E9C8',14,1.1],['dots','#C23B2E',7,1.2]]],
+burrito:['#EFE6D2',[['wrap']]],
+pasta:['#A83A28',[['dots','#8E2A1D',20,3],['penne',24],['pep',6],['cheese',5],['herbs','#4F7A3A',4]]],
+oats:['#EFE3C8',[['grains','#E0CFA6','#D8C49A',70],['coins','#F5E3A8',5,10],['swirl','#B5722F',7,110],['jam','#D99A2B'],['dots','#4A3B2A',22,0.9]]],
+buckwheat:['#C9A97C',[['dots','#8A5A33',120,2],['dots','#A87848',60,1.6],['strips','#D9A05B',6,30,12],['dots','#4F7A3A',12,5],['dots','#F5E9C8',10,1]]],
+salmon:['#F2EBD8',[['wedges',6],['fillet','#E8845F','#B55A3A',-8],['lemon',66,52],['herbs','#5F8F4A',10]]],
+turkey:['#E0C089',[['dots','#D9B45F',110,1.8],['dots','#C9A050',70,1.4],['chunks','#E0B077','#B5722F',8,14,14],['rings','#7E9C6B',5,7],['strips','#C23B2E',5,16,4.5]]],
+casserole:['#F2D98C',[['dots','#D9A05B',5,9],['berries'],['dots','#FFFFFF',30,1],['herbs','#5F8F4A',3]]],
+muffins:['#EFE6D2',[['meat','#E8C87A','#C9A050',3,27,27],['dots','#4F7A3A',10,2.4],['dots','#C23B2E',8,3.4],['dots','#F2D98C',10,1.6]]],
+chili:['#7E2B1E',[['riceSide'],['beans',10],['dots','#5A2A1A',16,2.6],['dollop',150,88,13],['herbs','#5F8F4A',4],['dots','#F2D98C',8,1.6]]],
+cutlets:['#F2EBD8',[['swirl','#E0D4B8',6,120],['meat','#C98A4B','#A86B33',3,29,19],['herbs','#5F8F4A',9]]],
+shrimp:['#F2E8D5',[['grains','#FBF3E2','#E5D6B8',70],['shrimp',5],['fan'],['coins','#DCE8CC',4,8],['lemon',200,140],['dots','#4A3B2A',8,1]]]
+};
+
+var artCache={};
+function artFor(id,ck){
+var key=id+':'+ck;
+if(artCache[key])return artCache[key];
+var d=BY_ID[id],cfg=ART[id]||['#EFE6D2',[]];
+var rnd=mulberry(hash(id));
+var R=function(a,b){return a+rnd()*(b-a);};
+var N=function(n,f){var s='';for(var i=0;i<n;i++)s+=f(i);return s;};
+var F=function(n){return n.toFixed(1);};
+var L={
+grains:function(c1,c2,n){return N(n,function(){var x=R(30,210),y=R(26,154);return '<ellipse cx="'+F(x)+'" cy="'+F(y)+'" rx="3" ry="1.4" fill="'+(rnd()>0.5?c1:c2)+'" transform="rotate('+Math.floor(R(0,180))+' '+F(x)+' '+F(y)+')"/>';});},
+dots:function(c,n,r){return N(n,function(){return '<circle cx="'+F(R(32,208))+'" cy="'+F(R(28,152))+'" r="'+r+'" fill="'+c+'"/>';});},
+strips:function(c,n,w,h){return N(n,function(){var x=R(40,200),y=R(34,146);return '<rect x="'+F(x-w/2)+'" y="'+F(y-h/2)+'" width="'+w+'" height="'+h+'" rx="'+(h/2)+'" fill="'+c+'" transform="rotate('+Math.floor(R(0,180))+' '+F(x)+' '+F(y)+')"/>';});},
+shreds:function(c,n){return N(n,function(){var x=R(32,190),y=R(30,150);return '<path d="M'+F(x)+' '+F(y)+' q'+F(R(6,14))+' '+F(R(-6,6))+' '+F(R(14,24))+' '+F(R(-3,3))+'" stroke="'+c+'" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".85"/>';});},
+coins:function(c,n,r){return N(n,function(){var x=R(40,200),y=R(34,146);return '<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+r+'" fill="'+c+'"/><circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+(r*0.45)+'" fill="#FFFFFF" opacity=".35"/>';});},
+rings:function(c,n,r){return N(n,function(){return '<circle cx="'+F(R(40,200))+'" cy="'+F(R(34,146))+'" r="'+r+'" fill="none" stroke="'+c+'" stroke-width="1.7"/>';});},
+chunks:function(c,s,n,w,h){return N(n,function(){var x=R(45,195),y=R(38,142);return '<rect x="'+F(x-w/2)+'" y="'+F(y-h/2)+'" width="'+w+'" height="'+h+'" rx="5" fill="'+c+'" stroke="'+s+'" stroke-width="1.4" transform="rotate('+Math.floor(R(0,90))+' '+F(x)+' '+F(y)+')"/>';});},
+meat:function(c,s,n,rx,ry){var pos=[[76,64],[160,60],[116,122],[150,116]];return N(n,function(i){var p=pos[i%4],x=p[0],y=p[1];return '<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+c+'" stroke="'+s+'" stroke-width="2"/><path d="M'+F(x-rx*0.55)+' '+F(y-ry*0.25)+' a'+F(rx*0.6)+' '+F(ry*0.5)+' 0 0 1 '+F(rx*1.1)+' 0" stroke="'+s+'" stroke-width="2.4" fill="none" opacity=".55"/>';});},
+swirl:function(c,w,y){return '<path d="M32 '+y+' q54 -16 104 2 t78 -6" stroke="'+c+'" stroke-width="'+w+'" fill="none" opacity=".6" stroke-linecap="round"/>';},
+dollop:function(x,y,r){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#FBF7EC"/><path d="M'+F(x-r*0.5)+' '+(y-2)+' a'+F(r*0.55)+' '+F(r*0.55)+' 0 0 1 '+r+' 4" stroke="#E5D6B8" stroke-width="2" fill="none" stroke-linecap="round"/>';},
+fillet:function(c,s,rot){return '<g transform="rotate('+rot+' 140 90)"><rect x="86" y="52" width="104" height="76" rx="16" fill="'+c+'" stroke="'+s+'" stroke-width="2"/>'+N(4,function(i){return '<path d="M94 '+(66+i*16)+' q44 6 88 0" stroke="'+s+'" stroke-width="3" fill="none" opacity=".6"/>';})+'</g>';},
+wedges:function(n){return N(n,function(){var x=R(36,196),y=R(34,146);return '<g transform="rotate('+Math.floor(R(0,360))+' '+F(x)+' '+F(y)+')"><path d="M'+F(x)+' '+F(y)+' l17 -6 a4 4 0 0 1 4 6 l-15 8 Z" fill="#E8C87A" stroke="#C9A050" stroke-width="1.4"/></g>';});},
+drum:function(n){return N(n,function(i){var x=84+i*74,y=64+(i%2)*44;return '<g transform="rotate('+(-14+i*22)+' '+x+' '+y+')"><ellipse cx="'+x+'" cy="'+y+'" rx="27" ry="17" fill="#C98A4B" stroke="#A86B33" stroke-width="2"/><path d="M'+(x-14)+' '+(y-5)+' a16 9 0 0 1 28 0" stroke="#E0B077" stroke-width="3" fill="none" opacity=".8"/><rect x="'+(x+24)+'" y="'+(y-2.5)+'" width="11" height="5" rx="2.5" fill="#FBF7EC"/><circle cx="'+(x+36)+'" cy="'+(y-3)+'" r="3.4" fill="#FBF7EC"/><circle cx="'+(x+36)+'" cy="'+(y+3)+'" r="3.4" fill="#FBF7EC"/></g>';});},
+wrap:function(){var w=function(y,rot){return '<g transform="rotate('+rot+' 120 '+y+')"><rect x="42" y="'+(y-22)+'" width="156" height="44" rx="22" fill="#E8CFA0" stroke="#C9A96B" stroke-width="1.5"/>'+N(4,function(i){return '<path d="M'+(66+i*30)+' '+(y-19)+' l10 38" stroke="#B07B3F" stroke-width="4.5" stroke-linecap="round" opacity=".45"/>';})+'<circle cx="176" cy="'+y+'" r="20" fill="#F2E8D5" stroke="#C9A96B" stroke-width="2"/><circle cx="176" cy="'+y+'" r="14" fill="#E8D9BC"/>'+N(7,function(){var cols=['#8A4B2D','#C23B2E','#7E9C6B','#D9A05B'];return '<circle cx="'+F(R(166,186))+'" cy="'+F(R(y-10,y+10))+'" r="'+F(R(2.5,4.5))+'" fill="'+cols[Math.floor(R(0,4))]+'"/>';})+'</g>';};return w(62,-4)+w(122,3);},
+penne:function(n){return N(n,function(){var x=R(40,200),y=R(34,146);return '<g transform="rotate('+Math.floor(R(0,180))+' '+F(x)+' '+F(y)+')"><rect x="'+F(x-8)+'" y="'+F(y-3.5)+'" width="16" height="7" rx="3.5" fill="#E8C87A" stroke="#D9B45F" stroke-width="1.2"/><path d="M'+F(x-5)+' '+F(y)+' h10" stroke="#C9A050" stroke-width="1.5"/></g>';});},
+pep:function(n){return N(n,function(){var x=R(50,190),y=R(40,140);return '<circle cx="'+F(x)+'" cy="'+F(y)+'" r="11" fill="#9E2B1E" stroke="#7E1F15" stroke-width="1.5"/><circle cx="'+F(x-3)+'" cy="'+F(y-3)+'" r="1.6" fill="#C4573F"/><circle cx="'+F(x+4)+'" cy="'+F(y+2)+'" r="1.6" fill="#C4573F"/>';});},
+crepes:function(){var b=function(x,y,a){return '<g transform="translate('+x+' '+y+') rotate('+a+')"><path d="M0 0 A34 34 0 0 1 68 0 Z" fill="#E0B077" stroke="#C98A4B" stroke-width="2"/><path d="M7 -1 h54" stroke="#FBF7EC" stroke-width="5" stroke-linecap="round"/>'+N(4,function(){return '<ellipse cx="'+F(R(12,56))+'" cy="'+F(R(-26,-8))+'" rx="'+F(R(3,6))+'" ry="'+F(R(2,3.5))+'" fill="#B5722F" opacity=".5"/>';})+'</g>';};return b(44,84,-8)+b(120,66,6)+b(96,140,-3);},
+fold:function(c){return '<rect x="40" y="38" width="160" height="102" rx="32" fill="'+c+'" stroke="#D9A05B" stroke-width="2"/><path d="M56 70 q64 -22 128 0" stroke="#F5E3A8" stroke-width="9" fill="none" stroke-linecap="round" opacity=".9"/>';},
+berries:function(){return N(6,function(){var x=R(42,198),y=R(35,145);return '<circle cx="'+F(x)+'" cy="'+F(y)+'" r="5" fill="#4A3B6B"/><circle cx="'+F(x-1.5)+'" cy="'+F(y-1.5)+'" r="1.2" fill="#8E7BA8"/>';})+N(4,function(){var x=R(45,195),y=R(40,140);return N(5,function(){return '<circle cx="'+F(x+R(-4,4))+'" cy="'+F(y+R(-4,4))+'" r="2.4" fill="#B03A4E"/>';});});},
+butter:function(x,y){return '<ellipse cx="'+x+'" cy="'+(y+4)+'" rx="18" ry="9" fill="#F5E3A8" opacity=".6"/><rect x="'+(x-9)+'" y="'+(y-7)+'" width="18" height="14" rx="3" fill="#F2D98C" stroke="#E8C87A" stroke-width="1.6"/>';},
+lemon:function(x,y){return '<circle cx="'+x+'" cy="'+y+'" r="13" fill="#F5E3A8" stroke="#E8C87A" stroke-width="2"/>'+N(6,function(i){return '<path d="M'+x+' '+y+' l'+F(11*Math.cos(i*1.05))+' '+F(11*Math.sin(i*1.05))+'" stroke="#E8C87A" stroke-width="1.5"/>';});},
+garlic:function(){return '<circle cx="120" cy="90" r="13" fill="#F2E8D5" stroke="#D9CDB4" stroke-width="1.6"/>'+N(5,function(i){return '<path d="M120 90 l'+F(11*Math.cos(i*1.26))+' '+F(11*Math.sin(i*1.26))+'" stroke="#D9CDB4" stroke-width="1.5"/>';})+'<circle cx="120" cy="90" r="2.4" fill="#D9CDB4"/>';},
+riceSide:function(){return '<rect x="26" y="22" width="66" height="136" fill="#F2E8D5"/>'+N(50,function(){var x=R(28,90),y=R(24,156);return '<ellipse cx="'+F(x)+'" cy="'+F(y)+'" rx="3" ry="1.4" fill="'+(rnd()>0.5?'#FBF3E2':'#E5D6B8')+'" transform="rotate('+Math.floor(R(0,180))+' '+F(x)+' '+F(y)+')"/>';});},
+beans:function(n){return N(n,function(){var x=R(105,200),y=R(35,145);return '<ellipse cx="'+F(x)+'" cy="'+F(y)+'" rx="7" ry="4.5" fill="#9E3B2A" stroke="#6B1F15" stroke-width="1.2" transform="rotate('+Math.floor(R(0,180))+' '+F(x)+' '+F(y)+')"/>';});},
+shrimp:function(n){return N(n,function(i){var x=140+R(-8,20),y=38+i*24;return '<path d="M'+F(x)+' '+F(y)+' q16 4 12 18 q-3 10 -14 8" stroke="#E8845F" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M'+F(x+4)+' '+F(y+3)+' q10 4 8 14" stroke="#C96B45" stroke-width="1.6" fill="none"/><path d="M'+F(x-2)+' '+F(y+1)+' l-7 -5 l2 9 Z" fill="#C9553A"/>';});},
+fan:function(){return N(5,function(i){var x=48+i*13,y=126-i*4;return '<path d="M'+x+' '+y+' q6 -16 12 0 q-6 6 -12 0Z" fill="#A8C48A" stroke="#7E9C6B" stroke-width="1.3"/>';});},
+noodles:function(n){return N(n,function(){var x=R(34,180),y=R(30,146);return '<path d="M'+F(x)+' '+F(y)+' q8 -7 16 0 t16 0" stroke="#F5E3A8" stroke-width="3.4" fill="none" stroke-linecap="round"/>';});},
+cubes:function(c,n){return N(n,function(){var x=R(38,192),y=R(32,142);return '<rect x="'+F(x)+'" y="'+F(y)+'" width="10" height="10" rx="2.5" fill="'+c+'" opacity=".9" transform="rotate('+Math.floor(R(0,90))+' 120 90)"/>';});},
+herbs:function(c,n){return N(n,function(){return '<rect x="'+F(R(36,196))+'" y="'+F(R(30,148))+'" width="6" height="2.2" rx="1.1" fill="'+c+'" transform="rotate('+Math.floor(R(0,180))+' 120 90)"/>';});},
+jam:function(c){return '<path d="M52 60 q30 16 62 6 t74 10" stroke="'+c+'" stroke-width="6" fill="none" opacity=".8" stroke-linecap="round"/>'+N(4,function(){return '<circle cx="'+F(R(50,190))+'" cy="'+F(R(44,76))+'" r="3.4" fill="'+c+'"/>';});},
+cheese:function(n){return N(n,function(){return '<ellipse cx="'+F(R(45,195))+'" cy="'+F(R(35,145))+'" rx="'+F(R(8,14))+'" ry="'+F(R(5,8))+'" fill="#F2D98C" opacity=".92"/>';});},
+peppers:function(n){var pos=[[76,64],[160,60],[116,122]];return N(n,function(i){var p=pos[i%3],x=p[0],y=p[1];return '<circle cx="'+x+'" cy="'+y+'" r="26" fill="#C23B2E" stroke="#9E2B1E" stroke-width="2"/><circle cx="'+x+'" cy="'+y+'" r="17" fill="#E8D9BC"/>'+N(6,function(){return '<circle cx="'+F(x+R(-11,11))+'" cy="'+F(y+R(-11,11))+'" r="2.6" fill="#8A5A33"/>';});});},
+dumplings:function(n,s){return N(n,function(){var x=R(40,200),y=R(34,146),a=Math.floor(R(0,360)),r=s||12;return '<g transform="rotate('+a+' '+F(x)+' '+F(y)+')"><path d="M'+F(x-r)+' '+F(y)+' a'+r+' '+r+' 0 0 1 '+(2*r)+' 0 Z" fill="#F2E8D5" stroke="#D9CDB4" stroke-width="1.6"/><path d="M'+F(x-r+2)+' '+F(y)+' q'+(r-2)+' 4 '+(2*r-4)+' 0" stroke="#D9CDB4" stroke-width="1.2" fill="none"/></g>';});}
+};
+var food='<rect x="26" y="22" width="188" height="136" fill="'+cfg[0]+'"/>';
+cfg[1].forEach(function(layer){var fn=L[layer[0]];if(fn)food+=fn.apply(null,layer.slice(1));});
+var uid=id+ck;
+var svg='<svg class="food" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(d.name)+'">'
++'<defs><clipPath id="cl-'+uid+'"><rect x="26" y="22" width="188" height="136" rx="18"/></clipPath>'
++'<filter id="gr-'+uid+'"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/></filter></defs>'
++'<ellipse cx="120" cy="173" rx="98" ry="6" fill="#241F19" opacity=".08"/>'
++'<rect x="8" y="70" width="9" height="40" rx="4" fill="#E8EAEE" stroke="#C6C9CE" stroke-width="1.5"/>'
++'<rect x="223" y="70" width="9" height="40" rx="4" fill="#E8EAEE" stroke="#C6C9CE" stroke-width="1.5"/>'
++'<rect x="14" y="10" width="212" height="160" rx="26" fill="#FDFCF8" stroke="#C6C9CE" stroke-width="2"/>'
++'<g clip-path="url(#cl-'+uid+')">'+food+'<rect x="26" y="22" width="188" height="136" filter="url(#gr-'+uid+')" opacity=".14"/></g>'
++'<rect x="26" y="22" width="188" height="136" rx="18" fill="none" stroke="#241F19" stroke-opacity=".1" stroke-width="5"/>'
++'<path d="M36 16 h56" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>'
++'<path d="M20 34 v34" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>';
+artCache[key]=svg;return svg;
+}
+
+var KEY='sosyan-planner-v3';
+function seed(){return{v:3,sound:true,tab:'dishes',profile:{sex:'m',weight:75,height:178,age:27,act:1.375},goal:'lose',
+sel:{mintai:7,cabbage:7,casserole:7,borsch:7},order:['mintai','cabbage','casserole','borsch'],light:{mintai:true,cabbage:true,casserole:true,borsch:true},
+checks:{},cookChecks:{},openRecipes:[],hideChecked:false,cat:'all',filter:{slot:'all',tag:null,q:'',sort:'default'},start:'12:00'};}
+var state=seed();
+try{
+var raw=localStorage.getItem(KEY);
+if(raw){var s=JSON.parse(raw);
+if(s&&s.v===3){state=Object.assign(seed(),s);
+state.profile=Object.assign(seed().profile,s.profile||{});
+state.filter=Object.assign(seed().filter,s.filter||{});
+var sel={};Object.keys(state.sel||{}).forEach(function(id){if(BY_ID[id])sel[id]=clamp(Math.round(state.sel[id])||7,1,14);});state.sel=sel;
+state.order=(state.order||[]).filter(function(id){return state.sel[id];});Object.keys(state.sel).forEach(function(id){if(state.order.indexOf(id)<0)state.order.push(id);});
+var lt={};Object.keys(state.light||{}).forEach(function(id){if(BY_ID[id]&&LIGHT[id])lt[id]=true;});state.light=lt;
+if(['dishes','week','list','cook'].indexOf(state.tab)<0)state.tab='dishes';
+if(['lose','keep','gain'].indexOf(state.goal)<0)state.goal='lose';
+if(!/^\d{2}:\d{2}$/.test(state.start))state.start='12:00';
+state.checks=state.checks||{};state.cookChecks=state.cookChecks||{};state.openRecipes=(state.openRecipes||[]).filter(function(id){return BY_ID[id];});
+state.profile.weight=clamp(+state.profile.weight||75,40,160);state.profile.height=clamp(+state.profile.height||178,140,215);state.profile.age=clamp(+state.profile.age||27,14,90);
+if([1.2,1.375,1.55,1.725].indexOf(+state.profile.act)<0)state.profile.act=1.375;state.profile.act=+state.profile.act;
+}}
+}catch(e){}
+var saveT=null;
+function save(){clearTimeout(saveT);saveT=setTimeout(function(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}},220);}
+
+var AC=null,master=null;
+function actx(){if(!AC){var A=window.AudioContext||window.webkitAudioContext;if(!A)return null;AC=new A();master=AC.createGain();master.gain.value=0.9;master.connect(AC.destination);}if(AC.state==='suspended')AC.resume();return AC;}
+function tone(f0,f1,dur,type,vol,at){var c=actx();if(!c)return;var t=c.currentTime+(at||0);var o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);if(f1!==f0)o.frequency.exponentialRampToValueAtTime(Math.max(f1,1),t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+0.006);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);o.connect(g);g.connect(master);o.start(t);o.stop(t+dur+0.02);}
+function play(n){if(!state.sound)return;try{
+if(n==='pop'){tone(480,720,0.1,'triangle',0.09);tone(960,960,0.06,'sine',0.05,0.03);}
+else if(n==='unpop'){tone(520,300,0.1,'triangle',0.07);}
+else if(n==='tick'){tone(1400,1100,0.05,'square',0.045);}
+else if(n==='untick'){tone(700,520,0.05,'square',0.035);}
+else if(n==='blip'){tone(880,880,0.05,'sine',0.05);}
+else if(n==='tab'){tone(620,660,0.05,'sine',0.04);}
+else if(n==='goal'){tone(340,640,0.16,'sine',0.07);}
+else if(n==='lite'){tone(700,1180,0.14,'sine',0.07);}
+else if(n==='no'){tone(180,140,0.1,'sawtooth',0.04);}
+else if(n==='chime'){[523.25,659.25,783.99].forEach(function(f,i){tone(f,f,0.22,'sine',0.08,i*0.09);});tone(1568,1568,0.3,'sine',0.035,0.3);}
+}catch(e){}}
+
+function isLight(id){return !!(state.light[id]&&LIGHT[id]);}
+function eff(d){var L=isLight(d.id)?LIGHT[d.id]:null;return L?{kcal:L.kcal,p:L.p,f:L.f,c:L.c,light:true}:{kcal:d.kcal,p:d.p,f:d.f,c:d.c,light:false};}
+function methodOf(d){var L=isLight(d.id)?LIGHT[d.id]:null;return (L&&L.method)?L.method:d.method;}
+function density(m){return m.kcal?m.p/m.kcal*100:0;}
+function tierOf(d){var m=eff(d),v=density(m);if(v>=6&&m.kcal<=620)return 'fit';if(v>=4&&m.kcal<=650)return 'ok';return 'limit';}
+var TIER={
+fit:{short:'отлично',title:'Отлично для похудения',text:'Много белка на калорию — хорошо насыщает и защищает мышцы в дефиците. Можно ставить в план смело.'},
+ok:{short:'норм',title:'Впишется, следи за порцией',text:'Нормальное блюдо для дефицита, но белка средне. Держи порцию по рецепту и добавляй овощи.'},
+limit:{short:'реже',title:'Лучше реже или в лайт-версии',text:'Калорийно и мало белка: наедаешься хуже, а калорий много. Включай лайт-версию или ешь 1–2 раза в неделю.'}
+};
+function ingredientsFor(d){
+var list=d.ing;
+if(!isLight(d.id))return list;
+return list.map(function(i){
+var n=i[0],q=i[1],u=i[2],c=i[3];
+if(n==='Майонез')return['Йогурт греческий 2%',q,'г',D];
+if(n==='Соус ранч')return['Йогурт греческий 2%',q,'г',D];
+if(n==='Сметана 15%')return['Сметана 10%',q,'г',D];
+if(n==='Фарш домашний (свинина+говядина)')return['Фарш куриный',q,'г',M];
+if(n==='Колбаса варёная «Докторская»')return['Грудка куриная (филе)',q,'г',M];
+if(n==='Свинина (лопатка)')return['Говядина (мякоть)',q,'г',M];
+if(n==='Рёбрышки копчёные')return['Грудка куриная (филе)',q,'г',M];
+if(n==='Куриное бедро (без кожи)')return['Грудка куриная (филе)',q,'г',M];
+if(n==='Бекон «Мираторг» мраморный')return['Грудка куриная (филе)',q,'г',M];
+if(n==='Мука пшеничная')return['Мука цельнозерновая',q,'г',G];
+if(n==='Творог 9%')return['Творог 2%',q,'г',D];
+if(n==='Творог 5% мягкий')return['Творог 2% мягкий',q,'г',D];
+if(n==='Масло подсолнечное'||n==='Оливковое масло'||n==='Масло сливочное'||n==='Кунжутное масло')return[n,Math.max(2,Math.round(q*0.5)),u,c];
+if(n==='Сахар')return[n,Math.round(q*0.4),u,c];
+if(n==='Варенье малиновое')return['Ягоды замороженные (смесь)',q,'г',V];
+if(n==='Мёд цветочный')return[n,Math.round(q*0.5),u,c];
+if(n==='Сыр чеддер'||n==='Моцарелла для пиццы')return[n,Math.round(q*0.6),u,c];
+if(n==='Пепперони (нарезка)')return[n,Math.round(q*0.4),u,c];
+if(n==='Арахисовая паста (без сахара)')return[n,Math.round(q*0.5),u,c];
+if(n==='Авокадо')return[n,0.25,u,c];
+if(n==='Сливки 10%')return[n,Math.round(q*0.6),u,c];
+return i;
+});
+}
+function targets(){
+var p=state.profile;
+var bmr=10*p.weight+6.25*p.height-5*p.age+(p.sex==='m'?5:-161);
+var tdee=bmr*p.act;
+var r10=function(x){return Math.round(x/10)*10;};
+var floor=p.sex==='m'?1500:1200;
+var norms={lose:Math.max(floor,r10(tdee*0.8)),keep:r10(tdee),gain:r10(tdee*1.1)};
+return{tdee:r10(tdee),norms:norms,norm:norms[state.goal],protein:Math.round(p.weight*(state.goal==='keep'?1.6:1.8))};
+}
+function selDishes(){return state.order.filter(function(id){return state.sel[id];}).map(function(id){return BY_ID[id];});}
+function distribute(d,p){
+var span=d.freezer?7:Math.min(7,d.fridge);
+var counts=[0,0,0,0,0,0,0];
+var base=Math.min(p,span);
+for(var k=0;k<base;k++)counts[Math.round(k*span/base)]++;
+for(var e=0;e<p-base;e++)counts[e%span]++;
+return counts;
+}
+function totals(){
+var ds=selDishes(),t=targets();
+var portions=0,kcalW=0,pW=0,fridgeN=0,freezerN=0,limitN=0,lightN=0;
+var days=[[],[],[],[],[],[],[]];
+ds.forEach(function(d){var p=state.sel[d.id],m=eff(d);portions+=p;kcalW+=m.kcal*p;pW+=m.p*p;
+if(tierOf(d)==='limit')limitN++;if(m.light)lightN++;
+var c=distribute(d,p);
+c.forEach(function(n,di){if(n>0){var frozen=d.freezer&&di>=d.fridge;days[di].push({d:d,n:n,frozen:frozen,m:m});if(frozen)freezerN+=n;else fridgeN+=n;}});
+});
+days.forEach(function(arr){arr.sort(function(a,b){return SLOT_ORD[a.d.slot]-SLOT_ORD[b.d.slot];});});
+var count=ds.length,avgKcal=Math.round(kcalW/7),avgP=Math.round(pW/7);
+return{ds:ds,t:t,portions:portions,count:count,avgKcal:avgKcal,avgP:avgP,containers:Math.max(0,portions-count),days:days,fridgeN:fridgeN,freezerN:freezerN,limitN:limitN,lightN:lightN,pct:t.norm?avgKcal/t.norm*100:0,gap:t.norm-avgKcal,dens:avgKcal?avgP/avgKcal*100:0};
+}
+function shopping(){
+var map={};
+selDishes().forEach(function(d){var p=state.sel[d.id];
+ingredientsFor(d).forEach(function(ing){var name=ing[0],q=ing[1],unit=ing[2],cat=ing[3];var key=cat+'|'+name+'|'+unit;
+if(!map[key])map[key]={key:key,cat:cat,name:name,unit:unit,qty:0};
+map[key].qty+=q*p;});
+});
+var T=totals();
+if(T.containers>0)map['Контейнеры|c|шт']={key:'Контейнеры|Контейнер стеклянный 500 мл с крышкой|шт',cat:'Контейнеры',name:'Контейнер стеклянный 500 мл с крышкой',unit:'шт',qty:T.containers};
+var items=Object.keys(map).map(function(k){return map[k];});
+items.forEach(function(it){it.qty=(it.unit==='шт')?Math.ceil(it.qty):Math.ceil(it.qty/10)*10;});
+items.sort(function(a,b){return CATS.indexOf(a.cat)-CATS.indexOf(b.cat);});
+return items;
+}
+function schedule(){
+var T=totals();
+if(!T.ds.length)return null;
+var order=state.order.filter(function(id){return state.sel[id];});
+var t=0,prepEnd={},tasks=[];
+order.forEach(function(id){var d=BY_ID[id];var a=d.steps.filter(function(s){return s[2]==='prep';}).reduce(function(s,x){return s+x[1];},0);
+tasks.push({type:'prep',id:id,start:t,end:t+a});t+=a;prepEnd[id]=t;});
+var prepTotal=t;
+var res={oven:[0,0],stove:[0,0],cold:[0]},cookEnd={};
+order.forEach(function(id){var d=BY_ID[id],meth=methodOf(d);var cm=d.steps.filter(function(s){return s[2]==='cook';}).reduce(function(s,x){return s+x[1];},0);
+if(cm>0){var slots=res[meth];var mi=slots.indexOf(Math.min.apply(null,slots));
+var st=Math.max(prepEnd[id],slots[mi]),en=st+cm;slots[mi]=en;cookEnd[id]=en;
+tasks.push({type:'cook',id:id,start:st,end:en});}
+else{cookEnd[id]=prepEnd[id];tasks.push({type:'cold',id:id,start:prepEnd[id],end:prepEnd[id]});}});
+var packOrder=order.slice().sort(function(a,b){return cookEnd[a]-cookEnd[b];});
+var chef=prepTotal,firstPack=Infinity;
+packOrder.forEach(function(id){var p=state.sel[id];var dur=4+Math.ceil(p*0.8);
+var st=Math.max(cookEnd[id],chef),en=st+dur;chef=en;firstPack=Math.min(firstPack,st);
+tasks.push({type:'pack',id:id,start:st,end:en});});
+var freeGap=Math.max(0,firstPack-prepTotal);
+if(freeGap>=8)tasks.push({type:'free',id:null,start:prepTotal,end:firstPack});
+var pri={prep:0,cook:1,cold:1,free:2,pack:3};
+tasks.sort(function(a,b){return a.start-b.start||pri[a.type]-pri[b.type];});
+var active=prepTotal+packOrder.reduce(function(s,id){return s+4+Math.ceil(state.sel[id]*0.8);},0);
+return{tasks:tasks,wall:chef,active:active,freeGap:freeGap,prepTotal:prepTotal};
+}
+function clock(min){var hm=state.start.split(':');var tot=(+hm[0]*60+(+hm[1])+min)%1440;var h=Math.floor(tot/60),m=tot%60;return (h<10?'0':'')+h+':'+(m<10?'0':'')+m;}
+function durTxt(min){if(min<60)return min+' мин';var h=Math.floor(min/60),m=min%60;return h+' ч'+(m?' '+m+' мин':'');}
+
+var tweens={};
+function animNum(key,from,to,dur,fn){
+if(tweens[key])cancelAnimationFrame(tweens[key]);
+if(RM||from===to){fn(to);return;}
+var st=performance.now();
+var loop=function(now){var k=clamp((now-st)/dur,0,1);var e=1-Math.pow(1-k,3);fn(from+(to-from)*e);if(k<1)tweens[key]=requestAnimationFrame(loop);else delete tweens[key];};
+tweens[key]=requestAnimationFrame(loop);
+}
+var prevKcal=0,prevPct=0,CIRC=2*Math.PI*72;
+
+function ringColor(pct,count){if(!count)return 'var(--line2)';if(pct>105)return 'var(--danger)';if(pct>=90)return 'url(#ringGrad)';return 'var(--amber)';}
+function statusInfo(T){if(!T.count)return{word:'Пусто',cls:'info'};if(T.pct>105)return{word:'Перебор',cls:'bad'};if(T.pct>=90)return{word:'В норме',cls:'ok'};if(T.pct>=75)return{word:'Недобор',cls:'warn'};return{word:'Мало еды',cls:'warn'};}
+function hintHTML(T){
+if(!T.count)return '<div class="hint info">'+I('info')+'<span>Выбери 3–4 блюда — по одному на каждый приём пищи. Порции = дни недели: 7 порций — это неделя.</span></div>';
+var h='';
+if(T.pct>105)h='<div class="hint bad">'+I('flame')+'<span>Перебор ~'+fmt(T.avgKcal-T.t.norm)+' ккал в день. Убери порцию, включи лайт у калорийных блюд или замени блюдо на более лёгкое.</span></div>';
+else if(T.pct<75)h='<div class="hint warn">'+I('flame')+'<span>Маловато: '+fmt(T.avgKcal)+' ккал в день. Слишком жёсткий дефицит срывается — добавь блюдо или порции.</span></div>';
+else if(T.pct<90){var gap=T.gap,best=SNACKS[0];SNACKS.forEach(function(sn){if(sn[1]<=gap+40&&sn[1]>best[1])best=sn;});
+h='<div class="hint warn">'+I('spark')+'<span>Недобор ~'+fmt(gap)+' ккал. Закроет перекус: <b>'+best[0]+'</b> ≈ '+best[1]+' ккал.</span></div>';}
+else h='<div class="hint ok">'+I('check')+'<span>Дефицит сходится: ~'+fmt(T.avgKcal)+' ккал и '+T.avgP+' г белка в день.'+(T.gap>40?' Остаток '+fmt(T.gap)+' ккал — на кофе с молоком ☕':'')+'</span></div>';
+if(T.avgP<T.t.protein-15)h+='<div class="hint warn">'+I('info')+'<span>Белка не хватает: '+T.avgP+' из '+T.t.protein+' г. В дефиците белок держит мышцы и сытость — добавь творог, рыбу или курицу.</span></div>';
+if(T.limitN>0)h+='<div class="hint bad">'+I('flame')+'<span>'+T.limitN+' '+plural(T.limitN,'блюдо','блюда','блюд')+' с пометкой «реже»: калорийно и мало белка. Включи у них «Лайт» — станет заметно легче.</span></div>';
+return h;
+}
+function cutBoxHTML(T){
+if(!T.count)return '';
+var v=T.dens,pct=clamp(v/10*100,0,100);
+var col=v>=6?'var(--sage-deep)':v>=4?'var(--amber)':'var(--danger)';
+var verdict=v>=6?'Отличная сытость: белка хватает, голода почти не будет.':v>=4?'Средняя сытость. Добавь овощей и следи за порциями.':'Мало белка на калорию — будет тянуть на перекусы. Включи лайт или замени блюда.';
+return '<div class="cutbox"><h4>'+I('shield',14)+' Разбор для похудения</h4>'
++'<div class="dens"><b style="color:'+col+'">'+v.toFixed(1)+'</b><span>г белка / 100 ккал · цель ≥ 6</span></div>'
++'<div class="densbar"><i style="width:'+pct.toFixed(1)+'%;background:'+col+'"></i><u></u></div>'
++'<div class="cutnote">'+verdict+(T.lightN?' <b>Лайт включён у '+T.lightN+' '+plural(T.lightN,'блюда','блюд','блюд')+'.</b>':'')+'</div></div>';
+}
+function panelHTML(T){
+var st=statusInfo(T);
+var off=CIRC*(1-clamp(prevPct,0,100)/100);
+var pPct=clamp(T.t.protein?T.avgP/T.t.protein*100:0,0,100);
+var gapCls=T.gap<0?'bad':(T.pct>=90?'good':'warn');
+var numCol=T.pct>105?'color:var(--danger)':(T.count&&T.pct<90?'color:var(--amber-deep)':'');
+var stCol=st.cls==='ok'?'var(--sage-deep)':st.cls==='bad'?'var(--danger)':st.cls==='warn'?'var(--amber-deep)':'var(--ink3)';
+return '<div class="card panel-card">'
++'<div class="panel-head">Твоя неделя <i></i></div>'
++'<div class="ring-wrap"><svg viewBox="0 0 172 172"><circle cx="86" cy="86" r="72" fill="none" stroke="var(--paper2)" stroke-width="13"/><circle class="ring-fg js-ring" cx="86" cy="86" r="72" fill="none" stroke="'+ringColor(T.pct,T.count)+'" stroke-width="13" stroke-linecap="round" stroke-dasharray="'+CIRC.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'" transform="rotate(-90 86 86)"/></svg>'
++'<div class="ring-center"><div class="ring-num js-avg" style="'+numCol+'">'+fmt(prevKcal)+'</div><div class="ring-sub">из '+fmt(T.t.norm)+' ккал/день</div><div class="ring-status" style="color:'+stCol+'">'+st.word+'</div></div></div>'
++'<div class="macro-rows">'
++'<div class="mrow"><span>Норма ('+(state.goal==='lose'?'похудение':state.goal==='keep'?'поддержание':'набор')+')</span><b>'+fmt(T.t.norm)+'</b></div>'
++'<div class="mrow"><span>В среднем за день</span><b>'+fmt(T.avgKcal)+'</b></div>'
++'<div class="mrow"><span>'+(T.gap<0?'Перебор':'Остаток')+'</span><b class="'+gapCls+'">'+fmt(Math.abs(T.gap))+'</b></div>'
++'<div class="mrow" style="border-bottom:0"><span>Белок</span><b>'+T.avgP+' из '+T.t.protein+' г</b></div></div>'
++'<div class="pbar"><i class="'+(pPct>=100?'full':'')+'" style="width:'+pPct.toFixed(1)+'%"></i></div>'
++cutBoxHTML(T)
++'<div class="stat-trio">'
++'<div class="stat"><b>'+T.count+'</b><span>'+plural(T.count,'блюдо','блюда','блюд')+'</span></div>'
++'<div class="stat"><b>'+T.portions+'</b><span>'+plural(T.portions,'порция','порции','порций')+'</span></div>'
++'<div class="stat" title="Первую порцию каждого блюда съедаешь сразу после готовки"><b>'+T.containers+'</b><span>'+plural(T.containers,'контейнер','контейнера','контейнеров')+'</span></div></div>'
++(T.count?'<div class="store-chips"><span class="store-chip fridge">'+I('box',14)+' '+T.fridgeN+' в холодильник</span><span class="store-chip freezer">'+I('snow',14)+' '+T.freezerN+' в морозилку</span></div>':'')
++hintHTML(T)
++'<button class="btn primary wide" data-action="tab" data-tab="list"'+(T.count?'':' disabled')+'>Список покупок '+I('arrowR',17)+'</button>'
++'<div class="panel-actions"><button class="btn ghost" data-action="export-plan"'+(T.count?'':' disabled')+'>'+I('download',16)+' Скачать план</button><button class="btn txt" data-action="reset-plan"'+(T.count?'':' disabled')+'>Сбросить</button></div>'
++'</div>';
+}
+function renderPanel(){
+var T=totals(),html=panelHTML(T);
+$('.js-panel').innerHTML=html;
+$('.js-panel-clone').innerHTML=html;
+$$('.js-badge-p').forEach(function(e){e.textContent=T.avgP;});
+$$('.js-mini-norm').forEach(function(e){e.textContent=fmt(T.t.norm);});
+var tl=$('.js-truth-live');
+if(T.count){
+var v=T.dens;
+tl.innerHTML='Сейчас в плане: <b style="color:'+(T.gap<0?'var(--danger)':'var(--sage-deep)')+'">'+fmt(T.avgKcal)+' ккал/день</b> при норме '+fmt(T.t.norm)+' · белок '+T.avgP+' г · <b>'+v.toFixed(1)+' г белка / 100 ккал</b>'+(T.limitN?' · <span style="color:var(--danger-deep)">'+T.limitN+' '+plural(T.limitN,'блюдо','блюда','блюд')+' «реже»</span>':' · все блюда подходят ✅');
+}else tl.innerHTML='План пока пуст — выбери блюда ниже, и я посчитаю дефицит и сытость.';
+var targetOff=CIRC*(1-clamp(T.pct,0,100)/100);
+requestAnimationFrame(function(){requestAnimationFrame(function(){$$('.js-ring').forEach(function(r){r.setAttribute('stroke-dashoffset',targetOff.toFixed(1));});});});
+animNum('kcal',prevKcal,T.avgKcal,800,function(v2){var s=fmt(v2);$$('.js-avg').forEach(function(e){e.textContent=s;});$$('.js-badge-kcal').forEach(function(e){e.textContent=s;});$$('.js-mini-kcal').forEach(function(e){e.textContent=s;});});
+var col=!T.count?'var(--line2)':T.pct>105?'var(--danger)':T.pct>=90?'var(--sage)':'var(--amber)';
+$$('.js-mini-ring').forEach(function(e){e.style.background='conic-gradient('+col+' '+clamp(T.pct,0,100)+'%, rgba(251,247,236,.2) 0)';});
+prevKcal=T.avgKcal;prevPct=clamp(T.pct,0,100);
+}
+function renderGoal(){
+var t=targets();
+$$('.goal-btn').forEach(function(b){b.classList.toggle('on',b.dataset.goal===state.goal);});
+$$('.js-goal-kcal').forEach(function(s){s.textContent=fmt(t.norms[s.dataset.g])+' ккал';});
+$$('.js-tdee').forEach(function(e){e.textContent=fmt(t.tdee)+' ккал';});
+}
+function renderProfile(){
+$$('.js-prof-weight').forEach(function(e){e.textContent=state.profile.weight;});
+$$('.js-prof-height').forEach(function(e){e.textContent=state.profile.height;});
+$$('.js-prof-age').forEach(function(e){e.textContent=state.profile.age;});
+$$('[data-action="sex"]').forEach(function(b){b.classList.toggle('on',b.dataset.sex===state.profile.sex);});
+}
+function filteredDishes(){
+var f=state.filter,T=totals();
+var arr=DISHES.filter(function(d){
+if(f.slot!=='all'&&d.slot!==f.slot)return false;
+if(f.tag){
+if(f.tag==='быстро'){if(d.time>30)return false;}
+else if(f.tag==='fit'){if(tierOf(d)!=='fit')return false;}
+else if(d.tags.indexOf(f.tag)<0)return false;
+}
+if(f.q){var q=f.q.toLowerCase();var hay=(d.name+' '+d.tags.join(' ')+' '+ingredientsFor(d).map(function(i){return i[0];}).join(' ')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+return true;
+});
+var gap=Math.max(60,T.gap);
+if(f.sort==='kcal')arr=arr.slice().sort(function(a,b){return eff(a).kcal-eff(b).kcal;});
+else if(f.sort==='protein')arr=arr.slice().sort(function(a,b){return eff(b).p-eff(a).p;});
+else if(f.sort==='density')arr=arr.slice().sort(function(a,b){return density(eff(b))-density(eff(a));});
+else if(f.sort==='time')arr=arr.slice().sort(function(a,b){return a.time-b.time;});
+else if(f.sort==='gap')arr=arr.slice().sort(function(a,b){return Math.abs(eff(a).kcal-gap)-Math.abs(eff(b).kcal-gap);});
+return arr;
+}
+function filtersActive(){var f=state.filter;return f.slot!=='all'||!!f.tag||!!f.q;}
+function renderFilters(){
+$$('[data-action="slot"]').forEach(function(b){b.classList.toggle('on',b.dataset.slot===state.filter.slot);});
+$$('[data-action="tag"]').forEach(function(b){b.classList.toggle('on',b.dataset.tag===state.filter.tag);});
+$('#clearFilters').hidden=!filtersActive();
+var T=totals();
+var allLight=T.count>0&&T.ds.every(function(d){return isLight(d.id);});
+$('#lightAllBtn').innerHTML=I('bolt',15)+(allLight?' Выключить лайт везде':' Лайт для всего плана');
+$('#lightAllBtn').disabled=!T.count;
+}
+function dishCard(d,i){
+var sel=!!state.sel[d.id],m=eff(d),tr=tierOf(d),L=LIGHT[d.id];
+var tags=d.tags.slice(0,2).map(function(t){return '<span class="tag'+(t==='острое'?' hot':t==='домашнее'?' home':'')+'">'+esc(t)+'</span>';}).join('');
+if(m.light)tags+='<span class="tag lite">лайт</span>';
+var p=state.sel[d.id]||7;
+var delta=m.light?(d.kcal-m.kcal):0;
+return '<article class="dish'+(sel?' is-sel':'')+'" style="--i:'+i+';--dc:'+d.color+'">'
++'<div class="dish-art">'+artFor(d.id,'g')
++'<button class="dish-info" data-action="recipe" data-id="'+d.id+'" aria-label="Рецепт: '+esc(d.name)+'">i</button>'
++'<button class="dish-pick'+(sel?' on':'')+'" data-action="toggle-dish" data-id="'+d.id+'" aria-pressed="'+sel+'" aria-label="'+(sel?'Убрать из плана':'Добавить в план')+'">'+I('check',17)+'</button>'
++'<div class="dish-tags">'+tags+'</div></div>'
++'<div class="dish-body"><div class="dish-slot">'+d.slot+'</div>'
++'<h3 class="dish-name">'+esc(d.name)+'</h3>'
++'<div class="dish-meta"><b>'+m.kcal+'</b> ккал · Б '+m.p+'<span class="tm">'+I('clock',13)+d.time+' мин</span></div>'
++'<div class="fit-row"><span class="fit-pill '+tr+'">'+TIER[tr].short+'</span><span class="fit-num">'+density(m).toFixed(1)+' г Б / 100 ккал</span></div>'
++(L?'<button class="light-btn'+(m.light?' on':'')+'" data-action="light" data-id="'+d.id+'" aria-pressed="'+m.light+'">'+I('bolt',14)+(m.light?' Лайт включён · −'+delta+' ккал':' Лайт-версия · −'+(d.kcal-L.kcal)+' ккал')+'</button>':'')
++(sel?'<div class="stepper"><button data-action="portion" data-id="'+d.id+'" data-d="-1" aria-label="Меньше порций">−</button><span><b>'+p+'</b> '+plural(p,'порция','порции','порций')+'</span><button data-action="portion" data-id="'+d.id+'" data-d="1" aria-label="Больше порций">+</button></div>'
+:'<button class="dish-add" data-action="toggle-dish" data-id="'+d.id+'">'+I('plus',15)+' В план</button>')
++'</div></article>';
+}
+function renderGrid(anim){
+var arr=filteredDishes(),grid=$('.js-grid');
+grid.classList.remove('anim');
+if(!arr.length){
+grid.innerHTML='<div class="empty" style="grid-column:1/-1">'+I('search',36)+'<h3>Ничего не нашлось</h3><p>'+(state.filter.q?'По запросу «'+esc(state.filter.q)+'» с такими фильтрами пусто.':'Попробуй убрать фильтры — или включи лайт у блюд, чтобы они попали в «для похудения».')+'</p><button class="btn ghost" data-action="clear-filters">Сбросить фильтры</button></div>';
+}else{
+grid.innerHTML=arr.map(function(d,i){return dishCard(d,i);}).join('');
+if(anim&&!RM){void grid.offsetWidth;grid.classList.add('anim');}
+}
+var T=totals();
+$('.js-found').textContent='Найдено '+arr.length+' из '+DISHES.length;
+$('.js-plan-count').textContent=T.count?T.count+' '+plural(T.count,'блюдо','блюда','блюд')+' в плане · '+T.portions+' '+plural(T.portions,'порция','порции','порций'):'план пока пуст';
+}
+function emptyHTML(icon,title,text){return '<div class="empty">'+I(icon,38)+'<h3>'+title+'</h3><p>'+text+'</p><button class="btn primary" data-action="tab" data-tab="dishes">Выбрать блюда '+I('arrowR',16)+'</button></div>';}
+function renderWeek(){
+var T=totals();
+$('#exportPlan').disabled=!T.count;
+var w=$('.js-week');
+if(!T.count){w.innerHTML=emptyHTML('calendar','Неделя пока пустая','Выбери блюда — и я разложу их по дням, посчитаю калории и скажу, что в морозилку.');return;}
+var days=T.days.map(function(meals,di){
+var kc=0,pr=0;meals.forEach(function(m){kc+=m.m.kcal*m.n;pr+=m.m.p*m.n;});
+var rows=meals.length?meals.map(function(m){return '<div class="meal" title="'+esc(m.d.name)+(m.m.light?' · лайт-версия':'')+(m.frozen?' · достань из морозилки с вечера':'')+'"><i style="background:'+m.d.color+'"></i><span class="nm">'+esc(m.d.short)+'</span>'+(m.m.light?'<span class="lt">L</span>':'')+(m.n>1?'<span class="x2">×'+m.n+'</span>':'')+(m.frozen?'<span class="frz">'+I('snow',13)+'</span>':'')+'</div>';}).join(''):'<div class="day-free">Свободный день — пообедай вне плана 🙂</div>';
+return '<div class="day" style="--i:'+di+'"><div class="day-h"><b>'+DAYS[di]+'</b><span>'+fmt(kc)+' ккал</span></div><div class="day-meals">'+rows+'</div><div class="day-f">Белок '+pr+' г</div></div>';
+}).join('');
+var legend=T.ds.map(function(d){return '<span><i style="background:'+d.color+'"></i>'+esc(d.short)+(isLight(d.id)?' (лайт)':'')+' · '+state.sel[d.id]+' '+plural(state.sel[d.id],'порция','порции','порций')+'</span>';}).join('');
+w.innerHTML='<div class="week-grid">'+days+'</div><div class="legend">'+legend+'</div>'
++'<div class="card storage-card">'+I('snow',26)+'<div><h4>Как хранить</h4><p><b>'+T.fridgeN+' '+plural(T.fridgeN,'порция','порции','порций')+'</b> — в холодильник на первые дни, <b>'+T.freezerN+'</b> — в морозилку (❄ в плане). Вечером переставь завтрашнюю порцию из морозилки в холодильник — утром просто разогреть. Подпиши крышки: блюдо + дата. Дни с ×2 — это перекус той же заготовкой. Значок <b>L</b> — лайт-версия блюда.</p></div></div>';
+}
+function listText(){
+var items=shopping();
+var out='🛒 сосян планер — список покупок на неделю ('+items.length+' '+plural(items.length,'позиция','позиции','позиций')+')\n';
+CATS.forEach(function(cat){var g=items.filter(function(i){return i.cat===cat;});if(!g.length)return;
+out+='\n'+cat.toUpperCase()+'\n';
+g.forEach(function(i){out+=(state.checks[i.key]?'✓ ':'• ')+i.name+' — '+fmt(i.qty)+' '+i.unit+'\n';});
+});
+return out;
+}
+function renderList(){
+var items=shopping();
+var total=items.length,checked=items.filter(function(i){return state.checks[i.key];}).length;
+$('.js-checked').textContent=checked;$('.js-total').textContent=total;
+var bar=$('.js-progress');bar.style.width=(total?checked/total*100:0)+'%';bar.classList.toggle('done',total>0&&checked===total);
+$('#copyBtn').disabled=!total;$('#dlBtn').disabled=!total;$('#resetChecks').disabled=!checked;
+$('#shareSlot').innerHTML=(navigator.share&&total)?'<button class="btn ghost" data-action="share-list" aria-label="Поделиться">'+I('share',16)+'</button>':'';
+var cats=CATS.filter(function(c){return items.some(function(i){return i.cat===c;});});
+if(state.cat!=='all'&&cats.indexOf(state.cat)<0)state.cat='all';
+var chips=$('.js-cat-chips');
+if(!total){chips.innerHTML='';$('.js-list-groups').innerHTML=emptyHTML('cart','Список пуст','Он соберётся сам, как только ты выберешь блюда: я сложу ингредиенты всех рецептов и умножу на порции.');return;}
+var ch='<button class="chip'+(state.cat==='all'?' on':'')+'" data-action="cat-chip" data-cat="all">Все <span class="n">'+(total-checked)+'</span></button>';
+cats.forEach(function(c){var rem=items.filter(function(i){return i.cat===c&&!state.checks[i.key];}).length;
+ch+='<button class="chip'+(state.cat===c?' on':'')+'" data-action="cat-chip" data-cat="'+esc(c)+'">'+I(CAT_ICON[c],15)+' '+CAT_SHORT[c]+' <span class="n">'+rem+'</span></button>';});
+ch+='<button class="chip'+(state.hideChecked?' on':'')+'" data-action="hide-checked" style="margin-left:auto">'+I('check',14)+' Скрыть купленное</button>';
+ch+='<button class="chip" data-action="check-all">'+(checked===total?'Снять все':'Отметить всё')+'</button>';
+chips.innerHTML=ch;
+var html='';
+cats.forEach(function(cat){
+if(state.cat!=='all'&&state.cat!==cat)return;
+var g=items.filter(function(i){return i.cat===cat;});
+var vis=state.hideChecked?g.filter(function(i){return !state.checks[i.key];}):g;
+if(!vis.length)return;
+var done=g.filter(function(i){return state.checks[i.key];}).length;
+html+='<div class="lgroup"><div class="lgroup-h">'+I(CAT_ICON[cat],19)+'<b>'+cat+'</b><span class="cnt">'+done+'/'+g.length+'</span><button data-action="check-cat" data-cat="'+esc(cat)+'">'+(done===g.length?'снять ✓':'все ✓')+'</button></div>';
+vis.forEach(function(i){var on=!!state.checks[i.key];
+html+='<label class="item'+(on?' done':'')+'"><input type="checkbox" data-action="check" data-key="'+esc(i.key)+'"'+(on?' checked':'')+'><span class="nm">'+esc(i.name)+'</span><span class="qty">'+fmt(i.qty)+' '+i.unit+'</span></label>';});
+html+='</div>';
+});
+if(!html)html='<div class="empty">'+I('check',38)+'<h3>Всё куплено! 🎉</h3><p>Можно закрывать магазин и ехать на кухню. Загляни во вкладку «Готовка» — там таймлайн дня.</p><button class="btn primary" data-action="tab" data-tab="cook">Открыть день готовки '+I('arrowR',16)+'</button></div>';
+$('.js-list-groups').innerHTML=html;
+}
+function cookProgress(d){var n=0;d.steps.forEach(function(s,i){if(state.cookChecks[d.id+':'+i])n++;});return n;}
+function renderCook(){
+var T=totals(),sch=schedule();
+var controls=$('.js-cook-controls'),body=$('.js-cook-body');
+if(!sch){controls.hidden=true;body.innerHTML=emptyHTML('pot','Плита пока холодная','Собери план — и я составлю расписание готовки: что за чем, что параллельно, и во сколько всё будет готово.');return;}
+controls.hidden=false;
+$('.js-cook-active').textContent=durTxt(sch.active);
+$('.js-cook-done').textContent=clock(sch.wall);
+$('.js-cook-free').textContent=sch.freeGap>=8?'~'+sch.freeGap+' мин':'—';
+var modeIc={oven:'flame',stove:'pot',cold:'snow'};
+var modeTxt={oven:'духовка',stove:'плита',cold:'без огня'};
+var orderRows=state.order.filter(function(id){return state.sel[id];}).map(function(id,idx,arr){
+var d=BY_ID[id],a=d.steps.filter(function(s){return s[2]==='prep';}).reduce(function(s,x){return s+x[1];},0);
+return '<div class="order-row" draggable="true" data-id="'+id+'"><span class="grip">'+I('drag',16)+'</span><i class="dot" style="background:'+d.color+'"></i><span class="nm">'+esc(d.short)+(isLight(id)?' · лайт':'')+'</span><span class="mt">'+I(modeIc[methodOf(d)],13)+' подготовка '+a+' мин</span><span class="mv"><button data-action="order-move" data-id="'+id+'" data-d="-1" aria-label="Выше"'+(idx===0?' disabled':'')+'>'+I('up',13)+'</button><button data-action="order-move" data-id="'+id+'" data-d="1" aria-label="Ниже"'+(idx===arr.length-1?' disabled':'')+'>'+I('down',13)+'</button></span></div>';
+}).join('');
+var trows=sch.tasks.map(function(t,i){
+if(t.type==='free')return '<div class="trow free-row" style="--i:'+i+'"><span class="tt">'+clock(t.start)+'–'+clock(t.end)+'</span><span class="ti free">'+I('spark',16)+'</span><span class="tx"><b>Свободен ~'+(t.end-t.start)+' мин</b><span>всё печётся и варится само — отдыхай или мой посуду</span></span></div>';
+var d=BY_ID[t.id],meth=methodOf(d),cls,ic,title,sub;
+if(t.type==='prep'){cls='prep';ic='flame';title='Подготовка: '+d.short;sub=d.steps.filter(function(s){return s[2]==='prep';}).length+' шага по рецепту';}
+else if(t.type==='cook'){cls=meth==='oven'?'oven':'stove';ic=meth==='oven'?'flame':'pot';title='Готовка: '+d.short;sub=modeTxt[meth]+(meth==='oven'?' 200°':'')+(isLight(d.id)?' · лайт':'');}
+else if(t.type==='cold'){cls='cold';ic='snow';title=d.short+' — в холодильник';sub='ночь настаивается, утром готово';}
+else{cls='pack';ic='box';title='Фасовка: '+d.short;var p=state.sel[d.id];var dd=distribute(d,p);var fz=0;dd.forEach(function(n,di){if(d.freezer&&di>=d.fridge)fz+=n;});sub=p+' '+plural(p,'порция','порции','порций')+(fz?' · '+fz+' в морозилку ❄':' · всё в холодильник');}
+var par=(t.type==='cook')?'<span class="par">параллельно</span>':'';
+var tt=t.start===t.end?clock(t.start):clock(t.start)+'–'+clock(t.end);
+return '<div class="trow" style="--i:'+i+'"><span class="tt">'+tt+'</span><span class="ti '+cls+'">'+I(ic,16)+'</span><span class="tx"><b>'+esc(title)+par+'</b><span>'+sub+'</span></span></div>';
+}).join('');
+var doneRow='<div class="trow done-row" style="--i:'+sch.tasks.length+'"><span class="tt">'+clock(sch.wall)+'</span><span class="ti">'+I('check',16)+'</span><span class="tx"><b>Всё готово 🎉</b><span>'+T.containers+' '+plural(T.containers,'контейнер','контейнера','контейнеров')+' подписаны · неделя закрыта</span></span></div>';
+var recipes=T.ds.map(function(d){
+var p=state.sel[d.id],done=cookProgress(d),open=state.openRecipes.indexOf(d.id)>=0,m=eff(d);
+var ings=ingredientsFor(d).map(function(i){var q=(i[2]==='шт')?Math.ceil(i[1]*p):Math.ceil(i[1]*p/10)*10;return esc(i[0])+' <b>'+fmt(q)+' '+i[2]+'</b>';}).join(' · ');
+var liteNote=isLight(d.id)?'<div class="lite-note">'+I('bolt',15)+'<span><b>Лайт-версия:</b> '+esc(LIGHT[d.id].note)+'. Итого '+m.kcal+' ккал · Б '+m.p+' на порцию.</span></div>':'';
+var steps=d.steps.map(function(s,i){var on=!!state.cookChecks[d.id+':'+i];
+return '<label class="cstep'+(on?' done':'')+'"><input type="checkbox" data-action="cookcheck" data-id="'+d.id+'" data-idx="'+i+'"'+(on?' checked':'')+'><span class="tx">'+esc(s[0])+'<small>'+(s[2]==='prep'?'подготовка':s[2]==='cook'?(s[1]===0?'ночь в холодильнике':modeTxt[methodOf(d)]):'')+(s[1]?' · '+s[1]+' мин':'')+'</small></span></label>';}).join('');
+return '<details class="recipe" data-rid="'+d.id+'"'+(open?' open':'')+'><summary><i class="dot" style="background:'+d.color+'"></i><span class="nm">'+esc(d.name)+(isLight(d.id)?' · лайт':'')+'</span><span class="pr">'+done+'/'+d.steps.length+'</span><span class="chev">'+I('down',16)+'</span></summary><div class="recipe-b">'+liteNote+'<h5>Продукты на '+p+' '+plural(p,'порцию','порции','порций')+'</h5><p class="ing-line">'+ings+'</p><h5>Шаги — отмечай по ходу</h5>'+steps+'</div></details>';
+}).join('');
+body.innerHTML='<h3 class="sec-h" style="font-size:16px">Порядок подготовки</h3><div class="order-list">'+orderRows+'</div><p class="drag-hint">'+I('drag',13)+' Перетащи строки (или стрелками) — таймлайн пересчитается.</p>'
++'<h3 class="sec-h" style="font-size:16px">Таймлайн дня <button class="btn txt" data-action="cook-reset" style="margin-left:auto">'+I('reset',14)+' сбросить шаги</button></h3><div class="timeline">'+trows+doneRow+'</div>'
++'<h3 class="sec-h" style="font-size:16px">Рецепты на день</h3>'+recipes;
+}
+var drawerId=null,drawerDraft=7,drawerTimer=null;
+function renderDrawer(){
+if(!drawerId)return;
+var d=BY_ID[drawerId],sel=!!state.sel[d.id],p=sel?state.sel[d.id]:drawerDraft;
+var m=eff(d),tr=tierOf(d),L=LIGHT[d.id];
+var tags=d.tags.map(function(t){return '<span class="d-chip'+(t==='острое'?' hot':'')+'">'+esc(t)+'</span>';}).join('');
+var rows=ingredientsFor(d).map(function(i){var per=(i[2]==='шт'&&i[1]%1!==0)?String(i[1]).replace('.',','):fmt(i[1]);var tot=(i[2]==='шт')?Math.ceil(i[1]*p):Math.ceil(i[1]*p/10)*10;
+return '<tr><td>'+esc(i[0])+'</td><td>'+per+' '+i[2]+'</td><td class="tot">'+fmt(tot)+' '+i[2]+'</td></tr>';}).join('');
+var steps=d.steps.map(function(s){return '<li><span>'+esc(s[0])+'<small>'+(s[2]==='prep'?'подготовка':(s[1]===0?'ночь в холодильнике':{oven:'духовка',stove:'плита',cold:'холодильник'}[methodOf(d)]))+(s[1]?' · '+s[1]+' мин':'')+'</small></span></li>';}).join('');
+var cmp='';
+if(L){
+var on=isLight(d.id);
+cmp='<div class="d-sec">Обычная и лайт-версия</div><div class="cmp">'
++'<div class="cmp-col'+(!on?' on':'')+'"><h6>Обычная'+(!on?' · в плане':'')+'</h6>'
++'<div class="kv"><span>Ккал</span><b>'+d.kcal+'</b></div><div class="kv"><span>Белки</span><b>'+d.p+' г</b></div><div class="kv"><span>Жиры</span><b>'+d.f+' г</b></div><div class="kv"><span>Углеводы</span><b>'+d.c+' г</b></div><div class="kv"><span>Б / 100 ккал</span><b>'+density({kcal:d.kcal,p:d.p}).toFixed(1)+'</b></div></div>'
++'<div class="cmp-col'+(on?' on':'')+'"><h6>Лайт'+(on?' · в плане':'')+'</h6>'
++'<div class="kv"><span>Ккал</span><b>'+L.kcal+'</b></div><div class="kv"><span>Белки</span><b>'+L.p+' г</b></div><div class="kv"><span>Жиры</span><b>'+L.f+' г</b></div><div class="kv"><span>Углеводы</span><b>'+L.c+' г</b></div><div class="kv"><span>Б / 100 ккал</span><b>'+density({kcal:L.kcal,p:L.p}).toFixed(1)+'</b></div>'
++'<div class="delta">−'+(d.kcal-L.kcal)+' ккал · +'+(L.p-d.p)+' г белка</div></div></div>'
++'<div class="lite-note">'+I('bolt',15)+'<span><b>Что меняем:</b> '+esc(L.note)+'.</span></div>'
++'<button class="light-btn'+(on?' on':'')+'" style="width:100%;margin-top:10px" data-action="light" data-id="'+d.id+'" aria-pressed="'+on+'">'+I('bolt',14)+(on?' Лайт включён — вернуть обычную':' Включить лайт-версию')+'</button>';
+}
+$('.js-drawer').innerHTML='<div class="drawer-h"><b>Рецепт</b><button class="drawer-x" data-action="drawer-close" aria-label="Закрыть">'+I('x',17)+'</button></div>'
++'<div class="drawer-b"><div class="drawer-art">'+artFor(d.id,'d')+'</div>'
++'<div class="d-name">'+esc(d.name)+(m.light?' · лайт':'')+'</div>'
++'<div class="d-sub"><span class="d-chip slot">'+d.slot+'</span><span class="d-chip">'+I('clock',12)+' '+d.time+' мин</span>'+tags+'</div>'
++'<div class="verdict '+tr+'"><b>'+TIER[tr].title+' · '+density(m).toFixed(1)+' г белка / 100 ккал</b><span>'+TIER[tr].text+'</span></div>'
++'<div class="macro-grid"><div class="mg k"><b>'+m.kcal+'</b><span>ккал</span></div><div class="mg"><b>'+m.p+'</b><span>белки</span></div><div class="mg"><b>'+m.f+'</b><span>жиры</span></div><div class="mg"><b>'+m.c+'</b><span>углев.</span></div></div>'
++cmp
++'<div class="d-sec">Ингредиенты'+(m.light?' (лайт)':'')+'</div><table class="ing-table"><thead><tr><th>Продукт</th><th>1 порция</th><th>'+p+' '+plural(p,'порц.','порц.','порц.')+'</th></tr></thead><tbody>'+rows+'</tbody></table>'
++'<div class="d-sec">Приготовление</div><ol class="d-steps">'+steps+'</ol>'
++'<div class="d-sec">Хранение</div><div class="d-store"><span class="store-chip fridge">'+I('box',14)+' холодильник: до '+d.fridge+' '+plural(d.fridge,'дня','дней','дней')+'</span>'+(d.freezer?'<span class="store-chip freezer">'+I('snow',14)+' морозилка: до 2 мес</span>':'<span class="store-chip fridge">не замораживать</span>')+'</div>'
++'<div class="d-tip">'+I('spark',16)+'<span>'+esc(d.tip)+'</span></div></div>'
++'<div class="drawer-f"><div class="stepper"><button data-action="drawer-portion" data-d="-1" aria-label="Меньше порций">−</button><span><b>'+p+'</b> '+plural(p,'порц.','порц.','порц.')+'</span><button data-action="drawer-portion" data-d="1" aria-label="Больше порций">+</button></div>'
++(sel?'<button class="btn remove" data-action="drawer-toggle">Убрать из плана</button>':'<button class="btn primary" data-action="drawer-toggle">'+I('plus',16)+' В план</button>')+'</div>';
+}
+function openDrawer(id){
+drawerId=id;drawerDraft=state.sel[id]||7;clearTimeout(drawerTimer);
+renderDrawer();
+var sc=$('.js-scrim'),dr=$('.js-drawer');
+sc.hidden=false;dr.hidden=false;
+requestAnimationFrame(function(){requestAnimationFrame(function(){sc.classList.add('open');dr.classList.add('open');});});
+document.body.style.overflow='hidden';
+var x=dr.querySelector('.drawer-x');if(x)x.focus();
+play('tab');
+}
+function closeDrawer(){
+var sc=$('.js-scrim'),dr=$('.js-drawer');
+sc.classList.remove('open');dr.classList.remove('open');
+document.body.style.overflow='';
+clearTimeout(drawerTimer);
+drawerTimer=setTimeout(function(){sc.hidden=true;dr.hidden=true;drawerId=null;},380);
+}
+var toastSeq=0,toastActions={};
+function dismissToast(el){if(!el||!el.parentNode)return;el.classList.remove('show');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},320);}
+function toast(msg,action){
+var root=$('.js-toasts');
+while(root.children.length>=3)dismissToast(root.firstChild);
+var id=++toastSeq,el=document.createElement('div');el.className='toast';
+el.innerHTML=I('spark',17)+'<span>'+msg+'</span>'+(action?'<button data-action="toast-undo" data-tid="'+id+'">'+esc(action.label)+'</button>':'');
+if(action)toastActions[id]=action.fn;
+root.appendChild(el);
+requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('show');});});
+setTimeout(function(){dismissToast(el);delete toastActions[id];},action?6000:3400);
+}
+function download(name,text){
+var blob=new Blob([text],{type:'text/plain;charset=utf-8'});
+var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},800);
+}
+function copyText(text,okMsg){
+var done=function(){toast(okMsg);};
+var fallback=function(){try{var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done();}catch(e){toast('Не вышло скопировать — скачай файл');}};
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(fallback);else fallback();
+}
+function planText(){
+var T=totals(),sch=schedule();
+var out='СОСЯН ПЛАНЕР — ПЛАН НЕДЕЛИ\n';
+out+='Цель: '+(state.goal==='lose'?'похудение':state.goal==='keep'?'поддержание':'набор')+' · норма '+fmt(T.t.norm)+' ккал · белок '+T.t.protein+' г\n';
+out+='В среднем за день: '+fmt(T.avgKcal)+' ккал · Б '+T.avgP+' · '+T.dens.toFixed(1)+' г белка / 100 ккал\n';
+out+=T.count+' '+plural(T.count,'блюдо','блюда','блюд')+' · '+T.portions+' '+plural(T.portions,'порция','порции','порций')+' · '+T.containers+' '+plural(T.containers,'контейнер','контейнера','контейнеров')+'\n';
+T.days.forEach(function(meals,di){
+var kc=0;meals.forEach(function(m){kc+=m.m.kcal*m.n;});
+out+='\n'+DAYS[di].toUpperCase()+' ('+fmt(kc)+' ккал)\n';
+if(!meals.length)out+='  свободный день\n';
+meals.forEach(function(m){out+='  '+m.d.slot+': '+m.d.name+(m.m.light?' [ЛАЙТ]':'')+(m.n>1?' ×'+m.n:'')+' — '+m.m.kcal+' ккал · Б '+m.m.p+(m.frozen?' ❄ из морозилки':'')+'\n';});
+});
+out+='\nЛАЙТ-ВЕРСИИ:\n';
+var anyL=false;
+T.ds.forEach(function(d){if(isLight(d.id)){anyL=true;out+='  '+d.short+': '+LIGHT[d.id].note+'\n';}});
+if(!anyL)out+='  не включены\n';
+out+='\nХРАНЕНИЕ: '+T.fridgeN+' в холодильник, '+T.freezerN+' в морозилку. Доставай с вечера.\n';
+if(sch)out+='ГОТОВКА: старт '+state.start+' → всё готово к '+clock(sch.wall)+' (активно '+durTxt(sch.active)+')\n';
+out+='\nКБЖУ — оценка. Масло, майонез и жирность фарша могут добавить 100–200 ккал к порции.\n';
+out+='\n'+listText();
+return out;
+}
+function renderAll(animGrid){
+renderGoal();renderProfile();renderFilters();renderGrid(animGrid);renderPanel();renderWeek();renderList();renderCook();
+if(drawerId)renderDrawer();
+save();
+}
+function applyTab(){
+document.body.dataset.tab=state.tab;
+$$('.view').forEach(function(v){v.classList.remove('active');});
+var sec=$('#view-'+state.tab);sec.classList.add('active');
+sec.classList.remove('enter');void sec.offsetWidth;sec.classList.add('enter');
+$$('.tab').forEach(function(t){var on=t.dataset.tab===state.tab;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);});
+$$('.bnav button').forEach(function(t){t.classList.toggle('on',t.dataset.tab===state.tab);});
+window.scrollTo({top:0,behavior:'auto'});
+}
+function renderSound(){
+var b=$('#sndBtn');
+b.classList.toggle('off',!state.sound);
+b.setAttribute('aria-pressed',state.sound);
+b.setAttribute('aria-label',state.sound?'Выключить звук':'Включить звук');
+b.innerHTML=I(state.sound?'sound':'mute',17)+'<span>Звук '+(state.sound?'вкл':'выкл')+'</span>';
+}
+function syncStatic(){
+$('#search').value=state.filter.q;
+$('#sortSel').value=state.filter.sort;
+$('#activity').value=String(state.profile.act);
+$('#startTime').value=state.start;
+renderSound();
+}
+function removeDish(id){
+var snap={sel:Object.assign({},state.sel),order:state.order.slice(),light:Object.assign({},state.light)};
+delete state.sel[id];state.order=state.order.filter(function(x){return x!==id;});
+renderAll(false);play('unpop');
+toast('Убрал «'+BY_ID[id].short+'» из плана',{label:'Вернуть',fn:function(){state.sel=snap.sel;state.order=snap.order;state.light=snap.light;renderAll(false);play('pop');}});
+}
+function addDish(id,p){
+state.sel[id]=clamp(p||7,1,14);
+if(state.order.indexOf(id)<0)state.order.push(id);
+renderAll(false);play('pop');
+}
+function toggleLight(id){
+if(!LIGHT[id])return;
+var d=BY_ID[id];
+if(isLight(id)){delete state.light[id];play('untick');renderAll(false);toast('«'+d.short+'» — обычная версия, '+d.kcal+' ккал');}
+else{state.light[id]=true;play('lite');renderAll(false);toast('«'+d.short+'» лайт: −'+(d.kcal-LIGHT[id].kcal)+' ккал, +'+(LIGHT[id].p-d.p)+' г белка');}
+}
+document.addEventListener('click',function(e){
+var btn=e.target.closest('[data-action]');
+if(!btn||btn.disabled)return;
+if(btn.tagName==='INPUT')return;
+var a=btn.dataset.action;
+if(a==='tab'){if(state.tab!==btn.dataset.tab){state.tab=btn.dataset.tab;applyTab();play('tab');save();}else window.scrollTo({top:0,behavior:'smooth'});}
+else if(a==='goal'){if(state.goal!==btn.dataset.goal){state.goal=btn.dataset.goal;play('goal');renderAll(false);}}
+else if(a==='sex'){if(state.profile.sex!==btn.dataset.sex){state.profile.sex=btn.dataset.sex;play('blip');renderAll(false);}}
+else if(a==='prof'){var k=btn.dataset.key,dd=+btn.dataset.d;var lim={weight:[40,160],height:[140,215],age:[14,90]}[k];var nv=clamp(state.profile[k]+dd,lim[0],lim[1]);if(nv===state.profile[k]){play('no');}else{state.profile[k]=nv;play('blip');renderAll(false);}}
+else if(a==='preset'){var pr=PRESETS[btn.dataset.preset];if(pr){state.sel=Object.assign({},pr.sel);state.order=Object.keys(pr.sel);state.light={};(pr.light||[]).forEach(function(id){state.light[id]=true;});renderAll(true);play('chime');toast(pr.msg);}}
+else if(a==='dice'){var pick=function(slot){var arr=DISHES.filter(function(d){return d.slot===slot;});return arr[Math.floor(Math.random()*arr.length)].id;};var ids=[pick('Завтрак'),pick('Обед'),pick('Ужин')];state.sel={};state.light={};ids.forEach(function(id){state.sel[id]=7;if(LIGHT[id])state.light[id]=true;});state.order=ids;renderAll(true);play('chime');toast('Случайная неделя — сразу в лайт-версиях 🎲');}
+else if(a==='light'){toggleLight(btn.dataset.id);}
+else if(a==='light-all'){var ds=selDishes();var allOn=ds.length&&ds.every(function(d){return isLight(d.id);});
+var snapL=Object.assign({},state.light);
+ds.forEach(function(d){if(!LIGHT[d.id])return;if(allOn)delete state.light[d.id];else state.light[d.id]=true;});
+play(allOn?'untick':'lite');renderAll(false);
+toast(allOn?'Лайт выключен у всего плана':'Лайт включён у всего плана — стало легче',{label:'Вернуть',fn:function(){state.light=snapL;renderAll(false);play('blip');}});}
+else if(a==='slot'){state.filter.slot=btn.dataset.slot;renderFilters();renderGrid(true);save();play('tab');}
+else if(a==='tag'){state.filter.tag=state.filter.tag===btn.dataset.tag?null:btn.dataset.tag;renderFilters();renderGrid(true);save();play('tab');}
+else if(a==='clear-filters'){state.filter.slot='all';state.filter.tag=null;state.filter.q='';$('#search').value='';renderFilters();renderGrid(true);save();play('tab');}
+else if(a==='toggle-dish'){var id=btn.dataset.id;if(state.sel[id])removeDish(id);else addDish(id,7);}
+else if(a==='portion'){var pid=btn.dataset.id,pd=+btn.dataset.d;var pn=clamp(state.sel[pid]+pd,1,14);if(pn===state.sel[pid]){play('no');}else{state.sel[pid]=pn;play('blip');renderAll(false);}}
+else if(a==='recipe'){openDrawer(btn.dataset.id);}
+else if(a==='drawer-close'){closeDrawer();play('tab');}
+else if(a==='drawer-toggle'){if(drawerId){if(state.sel[drawerId])removeDish(drawerId);else{addDish(drawerId,drawerDraft);toast('Добавлено: '+state.sel[drawerId]+' '+plural(state.sel[drawerId],'порция','порции','порций'));}renderDrawer();}}
+else if(a==='drawer-portion'){if(drawerId){var ddd=+btn.dataset.d;if(state.sel[drawerId]){var dn=clamp(state.sel[drawerId]+ddd,1,14);if(dn===state.sel[drawerId]){play('no');}else{state.sel[drawerId]=dn;renderAll(false);play('blip');}}else{var dn2=clamp(drawerDraft+ddd,1,14);if(dn2===drawerDraft){play('no');}else{drawerDraft=dn2;renderDrawer();play('blip');}}}}
+else if(a==='cat-chip'){state.cat=btn.dataset.cat;renderList();save();play('tab');}
+else if(a==='hide-checked'){state.hideChecked=!state.hideChecked;renderList();save();play('tab');}
+else if(a==='check-cat'){var cc=btn.dataset.cat;var cg=shopping().filter(function(i){return i.cat===cc;});var allc=cg.every(function(i){return state.checks[i.key];});cg.forEach(function(i){if(allc)delete state.checks[i.key];else state.checks[i.key]=true;});play(allc?'untick':'tick');renderList();save();}
+else if(a==='check-all'){var items=shopping();var alla=items.every(function(i){return state.checks[i.key];});items.forEach(function(i){if(alla)delete state.checks[i.key];else state.checks[i.key]=true;});play(alla?'untick':'chime');renderList();save();}
+else if(a==='copy-list'){copyText(listText(),'Список скопирован — отправь в чат или заметки 📋');play('tick');}
+else if(a==='download-list'){download('sosyan-spisok-pokupok.txt',listText());toast('Файл списка скачан');play('tick');}
+else if(a==='share-list'){if(navigator.share)navigator.share({title:'сосян планер — список покупок',text:listText()}).catch(function(){});}
+else if(a==='reset-checks'){var snapC=Object.assign({},state.checks);state.checks={};renderList();save();play('unpop');toast('Отметки сброшены',{label:'Вернуть',fn:function(){state.checks=snapC;renderList();save();play('tick');}});}
+else if(a==='reset-plan'){var snapP={sel:Object.assign({},state.sel),order:state.order.slice(),light:Object.assign({},state.light)};state.sel={};state.order=[];state.light={};renderAll(true);play('unpop');toast('План очищен',{label:'Вернуть',fn:function(){state.sel=snapP.sel;state.order=snapP.order;state.light=snapP.light;renderAll(true);play('pop');}});}
+else if(a==='reset-all'){var snapA=JSON.parse(JSON.stringify(state));state=seed();syncStatic();applyTab();renderAll(true);play('unpop');toast('Всё сброшено к началу',{label:'Вернуть',fn:function(){state=snapA;syncStatic();applyTab();renderAll(true);play('pop');}});}
+else if(a==='export-plan'){download('sosyan-plan-nedeli.txt',planText());toast('План недели скачан: дни, лайт-версии и список');play('tick');}
+else if(a==='sound'){state.sound=!state.sound;renderSound();save();if(state.sound)play('tick');toast(state.sound?'Звук включён 🔊':'Звук выключен 🔇');}
+else if(a==='order-move'){var oid=btn.dataset.id,od=+btn.dataset.d;var oi=state.order.indexOf(oid),oj=oi+od;if(oi<0||oj<0||oj>=state.order.length){play('no');}else{var tmp=state.order[oi];state.order[oi]=state.order[oj];state.order[oj]=tmp;play('blip');renderCook();save();}}
+else if(a==='cook-reset'){var snapK=Object.assign({},state.cookChecks);state.cookChecks={};renderCook();save();play('unpop');toast('Прогресс готовки сброшен',{label:'Вернуть',fn:function(){state.cookChecks=snapK;renderCook();save();play('tick');}});}
+else if(a==='toast-undo'){var fn=toastActions[btn.dataset.tid];if(fn){fn();delete toastActions[btn.dataset.tid];}dismissToast(btn.closest('.toast'));}
+});
+document.addEventListener('change',function(e){
+var t=e.target;
+if(t.matches('input[data-action="check"]')){
+var key=t.dataset.key,items=shopping();
+if(t.checked){state.checks[key]=true;var all=items.length&&items.every(function(i){return state.checks[i.key];});play(all?'chime':'tick');}
+else{delete state.checks[key];play('untick');}
+renderList();save();return;
+}
+if(t.matches('input[data-action="cookcheck"]')){
+var ck=t.dataset.id+':'+t.dataset.idx;
+if(t.checked){state.cookChecks[ck]=true;var d=BY_ID[t.dataset.id];play(cookProgress(d)===d.steps.length?'chime':'tick');}
+else{delete state.cookChecks[ck];play('untick');}
+renderCook();save();return;
+}
+if(t.id==='activity'){state.profile.act=parseFloat(t.value);play('goal');renderAll(false);return;}
+if(t.id==='sortSel'){state.filter.sort=t.value;renderGrid(true);save();play('tab');return;}
+if(t.id==='startTime'){if(/^\d{2}:\d{2}$/.test(t.value)){state.start=t.value;renderCook();save();play('blip');}else t.value=state.start;return;}
+});
+document.addEventListener('input',function(e){
+if(e.target.id==='search'){state.filter.q=e.target.value.trim();renderFilters();renderGrid(false);save();}
+});
+document.addEventListener('toggle',function(e){
+var d=e.target;
+if(d.matches&&d.matches('details.recipe')){
+var id=d.dataset.rid;
+if(d.open){if(state.openRecipes.indexOf(id)<0)state.openRecipes.push(id);}
+else state.openRecipes=state.openRecipes.filter(function(x){return x!==id;});
+save();
+}
+},true);
+document.addEventListener('keydown',function(e){
+if(e.key==='Escape'&&drawerId){closeDrawer();play('tab');}
+if(e.key==='/'&&!drawerId&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();if(state.tab!=='dishes'){state.tab='dishes';applyTab();}$('#search').focus();}
+});
+$('.js-scrim').addEventListener('click',function(){closeDrawer();play('tab');});
+var dragId=null;
+document.addEventListener('dragstart',function(e){
+var row=e.target.closest&&e.target.closest('.order-row');if(!row)return;
+dragId=row.dataset.id;row.classList.add('dragging');
+try{e.dataTransfer.setData('text/plain',dragId);e.dataTransfer.effectAllowed='move';}catch(err){}
+});
+document.addEventListener('dragover',function(e){
+var row=e.target.closest&&e.target.closest('.order-row');
+if(!row||!dragId||row.dataset.id===dragId)return;
+e.preventDefault();
+$$('.order-row.drag-over').forEach(function(r){r.classList.remove('drag-over');});
+row.classList.add('drag-over');
+});
+document.addEventListener('drop',function(e){
+var row=e.target.closest&&e.target.closest('.order-row');
+if(!row||!dragId)return;e.preventDefault();
+var target=row.dataset.id;
+if(target!==dragId){
+var arr=state.order.filter(function(x){return x!==dragId;});
+arr.splice(arr.indexOf(target),0,dragId);
+state.order=arr;play('blip');renderCook();save();
+}
+$$('.order-row.drag-over').forEach(function(r){r.classList.remove('drag-over');});
+});
+document.addEventListener('dragend',function(){
+dragId=null;
+$$('.order-row.dragging').forEach(function(r){r.classList.remove('dragging');});
+$$('.order-row.drag-over').forEach(function(r){r.classList.remove('drag-over');});
+});
+$('#tab-dishes').innerHTML=I('bowl',16)+' Блюда';
+$('#tab-week').innerHTML=I('calendar',16)+' Неделя';
+$('#tab-list').innerHTML=I('cart',16)+' Покупки';
+$('#tab-cook').innerHTML=I('pot',16)+' Готовка';
+$('#bn-dishes').innerHTML=I('bowl',21)+'<span>Блюда</span>';
+$('#bn-week').innerHTML=I('calendar',21)+'<span>Неделя</span>';
+$('#bn-list').innerHTML=I('cart',21)+'<span>Покупки</span>';
+$('#bn-cook').innerHTML=I('pot',21)+'<span>Готовка</span>';
+$('#truthIc').innerHTML=I('shield',18)+' Подойдут ли эти блюда для похудения?';
+$('#searchIc').innerHTML=I('search',17);
+$('#clockIc').innerHTML=I('clock',17);
+$('#miniArrow').innerHTML=I('arrowR',15);
+$('#diceBtn').innerHTML=I('dice',16)+' Случайная неделя';
+$('#copyBtn').innerHTML=I('copy',16)+' Скопировать список';
+$('#dlBtn').innerHTML=I('download',16)+' .txt';
+$('#exportPlan').innerHTML=I('download',16)+' Скачать план .txt';
+syncStatic();
+applyTab();
+renderAll(true);
+})();
+</script>
+</body>
+</html>
